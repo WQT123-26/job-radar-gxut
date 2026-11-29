@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-11-28T18:20:20",
- "count": 562,
+ "updated_at": "2026-11-29T03:53:42",
+ "count": 550,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "ac08c4d9f513f67794fbe887a9cbc839",
-   "company": "TCL实业控股股份有限公司",
-   "title": "电商运营管培生-日语",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "680630c292e0e7a1128b863c35292b9b",
-   "company": "TCL实业控股股份有限公司",
-   "title": "结构分析工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "2ce2d8a74704750720bbb394a5a93c1a",
@@ -40,28 +18,6 @@
    "dedup_key": "ab10633b9b4ce472aa3d7e502b8fc72b",
    "company": "TCL实业控股股份有限公司",
    "title": "海外销售(J14409)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "4ba4137d1f846924922adb4e50cbb205",
-   "company": "江阴旭辉人力资源有限公司",
-   "title": "快递员（文林镇）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "bc7152e927fc286aa39c7d22d06258b4",
-   "company": "江阴旭辉人力资源有限公司",
-   "title": "搬运工（城东街道）",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -147,28 +103,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "abfaf0af2f5b4a1af144ed3d9da2da7f",
-   "company": "湖北报业集团",
-   "title": "AIGC视觉设计师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "259929aa05c621c9ba064ea15043718d",
-   "company": "湖北报业集团",
-   "title": "二三维动画师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "1c5c96aed57d00504429d8cdb81074ba",
    "company": "湖北报业集团",
    "title": "视频创意编导",
@@ -194,28 +128,6 @@
    "dedup_key": "3653bf420ee6f02ce53aaf25ec487f45",
    "company": "湖北报业集团",
    "title": "短片创意编剧",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "f9454b00722466667044b2cac91ef9d2",
-   "company": "长安银行股份有限公司",
-   "title": "镇巴县支行综合运营支持岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e74203dcbaaae7f2a41d0c1ab32ced78",
-   "company": "长安银行股份有限公司",
-   "title": "勉县支行综合运营支持岗",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -257,28 +169,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "d34b0f45897fb4f94a47cfd6d50fc47d",
-   "company": "国核电力规划设计研究院有限公司",
-   "title": "【社会招聘】勘察设计岗\n（给排水）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "f1afca52c3056e08ff3da339321f3bef",
-   "company": "国核电力规划设计研究院有限公司",
-   "title": "【社会招聘】勘察设计岗\n（暖通）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "e9588ddf1d1fe698e2b80330ae35f394",
    "company": "国核电力规划设计研究院有限公司",
    "title": "【社会招聘】勘察设计岗\n（动力）",
@@ -293,28 +183,6 @@
    "dedup_key": "84c2b34be5cf831474d3ec18b05c2037",
    "company": "国核电力规划设计研究院有限公司",
    "title": "【社会招聘】项目工程师\n（核电QAQC方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "6d46e12758976a6b368704c1f6e2111d",
-   "company": "新疆新业能源化工有限责任公司",
-   "title": "供销中心副经理（销售）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "62d7f82d75002bd197c01c20020f8b7e",
-   "company": "新疆新业能源化工有限责任公司",
-   "title": "供销中心副经理（采购）",
    "location": "",
    "salary": "",
    "deadline": "",
