@@ -1,51 +1,7 @@
 {
- "updated_at": "2026-11-30T15:59:13",
- "count": 588,
+ "updated_at": "2026-11-30T23:30:06",
+ "count": 576,
  "items": [
-  {
-   "score": 20,
-   "dedup_key": "110a938890efc5540def8f5b6fc12ab4",
-   "company": "新疆新业能源化工有限责任公司",
-   "title": "聚甲醛工厂副经理（安全）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "ffd47e53816ef001c85d0baf0e54c1d7",
-   "company": "新疆新业能源化工有限责任公司",
-   "title": "聚甲醛工厂副经理（生产）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "4b4a3eaddd7f53183b3aef033998c208",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "法律合规管理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "7a6ebea37c3f89c17e988d123ac05bfd",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "会计核算管理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 20,
    "dedup_key": "3a368a8ea9ee3518f2050a8ae45cb466",
@@ -150,94 +106,6 @@
    "dedup_key": "d0f57968ee90252a8f5c11fd2eca4c37",
    "company": "国家电投集团钍基能源科技有限公司",
    "title": "过程仪表与控制工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e86e6d0ee9d87fc69709eef37ef3a337",
-   "company": "中国雄安集团公共服务管理有限公司",
-   "title": "运营管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "af2b521384211e46b373630b34fe7283",
-   "company": "国投生物制造创新研究院（无锡）有限公司",
-   "title": "业务助理实习生",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "6d018000bfe0960c187f474cff5e4b24",
-   "company": "北京机电工程研究所",
-   "title": "财务管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "5b359fcf5b35a9726eafed4fba2ed3f9",
-   "company": "北京机电工程研究所",
-   "title": "保密管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "257cd3a4ce897eaf86010d2bc6ceb429",
-   "company": "北京长城电子装备有限责任公司",
-   "title": "法律顾问",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "db34c707cbfe1f6258c2c38823b809e2",
-   "company": "雄安人才服务有限公司",
-   "title": "BIM工程师（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "809942b11a8cf353abeb94ca04fec07d",
-   "company": "中化学科学技术研究有限公司",
-   "title": "高性能树脂研发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "410a92fd973d09d6dfa1f5267a8107e7",
-   "company": "航天科工实验室",
-   "title": "数字化系统架构设计师",
    "location": "",
    "salary": "",
    "deadline": "",
