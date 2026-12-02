@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-02T08:08:22",
- "count": 588,
+ "updated_at": "2026-12-02T18:23:23",
+ "count": 578,
  "items": [
-  {
-   "score": 20,
-   "dedup_key": "3708bba16456c901ba64a95b37fdaf74",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "技术文档工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "1c1d757d193ff3712e446cb3eddb7b36",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "放射化学工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 20,
    "dedup_key": "aa6cb2bbed6aa2461a58311d4191495c",
@@ -40,28 +18,6 @@
    "dedup_key": "d0f57968ee90252a8f5c11fd2eca4c37",
    "company": "国家电投集团钍基能源科技有限公司",
    "title": "过程仪表与控制工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2000c60ab356899de1ba2a5e4a05a14b",
-   "company": "国电投广西核电有限公司",
-   "title": "中级主管工程师（发电策划方向）/生产日常计划工程师（发电策划方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "5be3ba149845a4c041fb7813325244f3",
-   "company": "国电投广西核电有限公司",
-   "title": "运行支持工程师（常规岛方向）",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -235,28 +191,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "d678bdf5fe912bba0f1dd3081a994b20",
-   "company": "广东博迈医疗",
-   "title": "广东博迈医疗2027届校招-数字化AI工程师（工业AI方向）",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3638792",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "1b2ed92329685b8faf47ce4884e9d85c",
-   "company": "广东博迈医疗",
-   "title": "广东博迈医疗2027届校招-注塑/挤出技术员",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3638794",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
    "dedup_key": "c09e41f2755842ef2150aba797af3980",
    "company": "广东博迈医疗",
    "title": "广东博迈医疗2027届校招-生产工程师",
@@ -265,72 +199,6 @@
    "deadline": "",
    "url": "https://career.scnu.edu.cn/detail/online?id=3638795",
    "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e23605e57371fd0da2496930297338c0",
-   "company": "广州德珹控股有限公司",
-   "title": "海外财务管理岗（硕士研究生,本科生）",
-   "location": "其他商务服务业",
-   "salary": "1万元以上",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11446",
-   "source": "gdufs"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d9bc8f10a5556d0ed87be992b639ecd4",
-   "company": "广东江谷生物材料科技有限公司",
-   "title": "大客户代表&部门经理（本科生）",
-   "location": "农药制造",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11449",
-   "source": "gdufs"
-  },
-  {
-   "score": 20,
-   "dedup_key": "981418a5230c8c03e0fd483c5a8488d1",
-   "company": "中建三局第三建设工程有限责任公司",
-   "title": "项目商务工程师（博士研究生,硕士研究生,本科生）",
-   "location": "房屋建筑业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157160",
-   "source": "gzhu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "60f4885f71bfc9ddd054bacc3c646ac0",
-   "company": "广东省视觉眼科学研究所",
-   "title": "信息化专员（二学位,本科生）",
-   "location": "其他科技推广和应用服务业",
-   "salary": "6000-8000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157171",
-   "source": "gzhu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d78fadd6dac0d1a5c099fc2c5dbc10cf",
-   "company": "甘肃省电力投资集团有限责任公司",
-   "title": "子公司生产运维岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "739797454593ab0537a74a9d5bf92968",
-   "company": "甘肃省电力投资集团有限责任公司",
-   "title": "新能源企业生产运维岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
   },
   {
    "score": 20,
@@ -6469,6 +6337,28 @@
    "deadline": "",
    "url": "https://www.iguopin.com/job-detail?id=",
    "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "703d417fc17d7a5301b6795e1065e963",
+   "company": "“百万英才汇南粤”——12月12、13号大型秋季综合",
+   "title": "“百万英才汇南粤”——12月12、13号大型秋季综合招聘会深圳场",
+   "location": "广东",
+   "salary": "",
+   "deadline": "",
+   "url": "https://career.scnu.edu.cn/detail/online?id=3645877",
+   "source": "scnu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "9b97df58faacaa7466f17b25f52dc6c4",
+   "company": "辽宁科技学院2026年面向社会公开",
+   "title": "辽宁科技学院2026年面向社会公开招聘和急需紧缺人才公告（第一批）",
+   "location": "广东",
+   "salary": "",
+   "deadline": "",
+   "url": "https://career.scnu.edu.cn/detail/online?id=3646260",
+   "source": "scnu"
   }
  ]
 }
