@@ -1,51 +1,7 @@
 {
- "updated_at": "2026-12-02T18:23:23",
- "count": 578,
+ "updated_at": "2026-12-03T04:08:20",
+ "count": 588,
  "items": [
-  {
-   "score": 20,
-   "dedup_key": "aa6cb2bbed6aa2461a58311d4191495c",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "业务数字化工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d0f57968ee90252a8f5c11fd2eca4c37",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "过程仪表与控制工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "894caf458c67f6ca381eb17aacd69faf",
-   "company": "国电投广西核电有限公司",
-   "title": "辅机维修工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e1eb5c3af8fde6feb48cc2bc16f59344",
-   "company": "国电投广西核电有限公司",
-   "title": "高压维修工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 20,
    "dedup_key": "b9463a0c74321006da88b4322593f6e7",
@@ -191,39 +147,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "c09e41f2755842ef2150aba797af3980",
-   "company": "广东博迈医疗",
-   "title": "广东博迈医疗2027届校招-生产工程师",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3638795",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "b0e09bf54a0954551d2d8b4743a64629",
-   "company": "甘肃省电力投资集团有限责任公司",
-   "title": "水电企业生产运维岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "95c914dac6b3e9dd0f16464aea9949b0",
-   "company": "甘肃省电力投资集团有限责任公司",
-   "title": "武威公司生产运维岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "c29b4e2bdb358020bf3df1c33fb99741",
    "company": "甘肃省电力投资集团有限责任公司",
    "title": "金昌公司生产运维岗",
@@ -276,61 +199,6 @@
    "deadline": "",
    "url": "https://www.iguopin.com/job-detail?id=",
    "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "578cdd38783f265537821d7247ab5e44",
-   "company": "中国平安保险（集团）股份有限公司",
-   "title": "个人非车部 非车主产品支持岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "68d8493571f9e616542ff6416f8ba444",
-   "company": "华南师范大学线上",
-   "title": "华南师范大学线上招聘简章",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3639075",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "98410cf005a0b16dec4a54b0123b605b",
-   "company": "2026年",
-   "title": "2026年招聘简章",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3635693",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "18e2b4025398151268e313ec495c5208",
-   "company": "昆山职业技术学院2026年下半年",
-   "title": "昆山职业技术学院2026年下半年招聘简章",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3638831",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d44652109469134a9d88581c16b72374",
-   "company": "中交四航局第三工程有限公司",
-   "title": "中交四航局第三工程有限公司2027届校园招聘简章",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3638841",
-   "source": "scnu"
   },
   {
    "score": 20,
@@ -6359,6 +6227,248 @@
    "deadline": "",
    "url": "https://career.scnu.edu.cn/detail/online?id=3646260",
    "source": "scnu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "60d6324015e7fb2cb7c29e559dd4e744",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "商务管理岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157155",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "b80c288eec223d839a72ad0e5488104b",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "技术管理岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "2000元以下/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157151",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "3bab069b505315c7aed3f7704402632d",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "安全管理岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157153",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "0c40510e71b96bc2b3d5b620d1540d66",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "商务成本岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "6000-8000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157156",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "97bae568df93fa5387e66197ceda5a0b",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "深化设计岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "6000-8000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157157",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "f31727fde8ff77e3262ef9fc83838d15",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "生产管理岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "6000-8000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157158",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "43ce485afb672e45b8a9cb3133b1d705",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "商务岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "6000-8000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157159",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "d616f83e1ea0c90d1fe891e833e7385c",
+   "company": "深圳市特区建工科工集团有限公司",
+   "title": "工艺技术岗（硕士研究生,本科生）",
+   "location": "房屋建筑业",
+   "salary": "6000-8000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157154",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "0339421f56228a46d58dfc909bcffb25",
+   "company": "合诚技术股份有限公司",
+   "title": "高分子材料研发工程师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "2d45a28463269b7390f057c8b8744612",
+   "company": "珠海冠宇电池股份有限公司",
+   "title": "材料采购主任工程师（广州）",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "368392fd92af3fa68a24659e8f1301bc",
+   "company": "张家港市KK实业有限公司",
+   "title": "高级商品开发-base东莞（香氛/服配/食品）",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "49a5373bc7cd403deef5da2050ff8400",
+   "company": "广州长江国际轻纺城有限公司",
+   "title": "品质主管(总部职能)",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "af7e6109a284d26ae3da0d7968e9c1f5",
+   "company": "蓝海博达科技有限公司",
+   "title": "高级PMC（佛山）",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "abf006d9376974a691fa1276f5c9a25c",
+   "company": "Cupshe",
+   "title": "海外市场营销策划专员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "2d7f7aed7aa5487dd07fe5ce19074eae",
+   "company": "Cupshe",
+   "title": "海外整合营销专员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "53339cebf1a2afac7ab84b766f18787f",
+   "company": "广州市万理诺物流有限公司",
+   "title": "总经理助理｜运力调度 & 整车成本管控",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "734e689800277444ae7ec5b16ab60f56",
+   "company": "森大集团",
+   "title": "绩效总监",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "8ecefe5d1222e1e5ff58d1030055a1a3",
+   "company": "京东物流",
+   "title": "仓库经理",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "3c7a8aca3da5154a1b41c50973ff6d6a",
+   "company": "广州玛菲雅餐饮品牌管理有限公司",
+   "title": "品牌副总监",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "bc3eeeeada7dcf5b99a8d038607644b1",
+   "company": "湘辣辣餐饮公司",
+   "title": "人才发展经理",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "12206ad05cb1b81b66136e804c66958c",
+   "company": "广东时代传媒集团有限公司",
+   "title": "活动策划执行",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "0f890a27bdd92b7056c4448405bdd57f",
+   "company": "广东福楼锦颐餐饮管理有限公司",
+   "title": "酒楼策划营销经理",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
   }
  ]
 }
