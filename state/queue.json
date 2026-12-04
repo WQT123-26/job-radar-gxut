@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-04T11:37:39",
- "count": 588,
+ "updated_at": "2026-12-04T19:18:20",
+ "count": 583,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "2b3cbc66e413fc46dfb351399a728209",
-   "company": "美的集团",
-   "title": "产品工艺中级工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "f791518550fd6b0d0d9a2596e186c9a2",
-   "company": "美的集团",
-   "title": "海外销售中级代表-中东",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "f6136352e515cfe3e913981f135b15f6",
@@ -345,28 +323,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "04196a2c5545ab971777d2d8108651ea",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "核工艺系统工程师（工艺综合）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "b65d61f22b5d3139d7f8149e1267b190",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "容器设备研发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "64eb2c2c9afdd100eb81e7248f7648fb",
    "company": "国家电投集团钍基能源科技有限公司",
    "title": "热交换设备研发工程师",
@@ -381,94 +337,6 @@
    "dedup_key": "4eca190afb9d44098e5f9e310ffa526a",
    "company": "国家电投集团钍基能源科技有限公司",
    "title": "装换料与非标设备工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "4c42d1065f150871ede7ed592f70e77f",
-   "company": "海南海控人才服务有限公司",
-   "title": "园林景观工程师（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2628d4b85018ea4239ddeabb4a4ec6e5",
-   "company": "中国航空传媒有限责任公司",
-   "title": "信息安全工程师（网络安全）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "1d52d3ce1aa8f945feb7c4ec6f3727ce",
-   "company": "国药集团北京医疗器械有限公司",
-   "title": "驻院项目代表",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2b7754588725b49bebdab7c1a5dedcc8",
-   "company": "海保人寿保险股份有限公司",
-   "title": "股权投资经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "99ca326c3dcdf927d44b69c64406b991",
-   "company": "成都臻琰科技有限公司",
-   "title": "数据分析",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "5b9b7dad742b029b0c167c57a310582b",
-   "company": "上海立远国际物流有限公司",
-   "title": "销售专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "96192178185c97094e4969940a8361a2",
-   "company": "张家港市杨舍镇四季果鲜水果批发行",
-   "title": "水果店营业员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "6b4a226a0333bf877a201b6aa41eb8a0",
-   "company": "中国东方电气集团有限公司",
-   "title": "2027校园招聘-产品研发（电气研发工程师）",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -6468,6 +6336,83 @@
    "salary": "8000-10000元/月",
    "deadline": "",
    "url": "https://jy.gzhu.edu.cn/job-detail?id=157243",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "66aa1bc26ee34ce1d8a42bcec321a48f",
+   "company": "广东九联科技股份有限公司",
+   "title": "销售专员toB（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "6000-8000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=155724",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "7ded12f91ebda2bdf2c2a4075a72ca53",
+   "company": "广东九联科技股份有限公司",
+   "title": "管培生（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157234",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a62c89451af03b06c028467860f7837f",
+   "company": "广东九联科技股份有限公司",
+   "title": "助理研发工程师...（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157235",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "ecd640be30d04f83eadf9e5299b6d9a0",
+   "company": "广东九联科技股份有限公司",
+   "title": "嵌入式软件开发工程师（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157236",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "d6d04f78799dc5d48e7f798fc5f5bd49",
+   "company": "广东九联科技股份有限公司",
+   "title": "AI技术管培生（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157237",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "fc370cb5d9dfcedbf7aba0de279d21b0",
+   "company": "广东九联科技股份有限公司",
+   "title": "JAVA开发工程师（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157238",
+   "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "63a42b095787ab93c5a602de2c32ed7b",
+   "company": "广东九联科技股份有限公司",
+   "title": "软件测试工程师（硕士研究生,本科生）",
+   "location": "其他信息技术服务业",
+   "salary": "8000-10000元/月",
+   "deadline": "",
+   "url": "https://jy.gzhu.edu.cn/job-detail?id=157240",
    "source": "gzhu"
   }
  ]
