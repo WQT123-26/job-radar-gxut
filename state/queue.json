@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-04T19:18:20",
- "count": 583,
+ "updated_at": "2026-12-05T04:36:59",
+ "count": 588,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "f6136352e515cfe3e913981f135b15f6",
-   "company": "美的集团",
-   "title": "现场工艺中级工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "d5f85ce30b26ded0b497f33bdc0c64f1",
-   "company": "美的集团",
-   "title": "结构开发中级工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "4de9698004011b931475ee5bc3cdef78",
@@ -323,83 +301,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "64eb2c2c9afdd100eb81e7248f7648fb",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "热交换设备研发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "4eca190afb9d44098e5f9e310ffa526a",
-   "company": "国家电投集团钍基能源科技有限公司",
-   "title": "装换料与非标设备工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "54dfbb5d9b8157b6fa29789d43ce7b64",
-   "company": "北京汽车研究总院有限公司",
-   "title": "物理AI研发超级产品经理(J14476)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "a59bfc56ee825cb8e0e7a16f33fc7c31",
-   "company": "秦皇岛捷云商贸有限公司",
-   "title": "建筑业财务总监",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "36d73936b3e4bc76f8e3b45e507ac1de",
-   "company": "秦皇岛捷云商贸有限公司",
-   "title": "出纳",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "416a26c375b4df2164ba89cb28eb3495",
-   "company": "南阳同昌人力资源管理有限公司",
-   "title": "河南省豫地硅材料有限公司-安全生产岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "b421c2b64e8ebb89d5e82045c7b8b702",
-   "company": "南阳同昌人力资源管理有限公司",
-   "title": "河南省豫地硅材料有限公司-地质测绘科技术员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "f3e0516f5dbe24dcee06fb1278da2bba",
    "company": "南阳同昌人力资源管理有限公司",
    "title": "河南省豫地硅材料有限公司-运营调度科技术员",
@@ -419,39 +320,6 @@
    "deadline": "",
    "url": "https://www.iguopin.com/job-detail?id=",
    "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c30e50c177f4a39bf6bc5453b5442507",
-   "company": "厦门海鸿盛精密科技有限公司",
-   "title": "模具工艺",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "6f1500c3e295520ce7ee94e93a5de737",
-   "company": "深圳市鸿荣源资产运营有限公司",
-   "title": "公寓储备店长（本科生）",
-   "location": "房地产开发经营",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11455",
-   "source": "gdufs"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e557ebf81c951ec679666b45ee5ecee6",
-   "company": "深圳市鸿荣源资产运营有限公司",
-   "title": "商业空间顾问（本科生）",
-   "location": "房地产开发经营",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11454",
-   "source": "gdufs"
   },
   {
    "score": 20,
@@ -6414,6 +6282,193 @@
    "deadline": "",
    "url": "https://jy.gzhu.edu.cn/job-detail?id=157240",
    "source": "gzhu"
+  },
+  {
+   "score": 20,
+   "dedup_key": "e4336e0add9803c1080346e860f07b76",
+   "company": "重庆渝指数科技有限公司",
+   "title": "出纳岗",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "93fe35f3e2beb395127f49517d495489",
+   "company": "国药东风总医院",
+   "title": "神经内科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "d9233f8fe6a17cf14a5f9c1315b757ba",
+   "company": "国药东风总医院",
+   "title": "卫生专业技术人员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a3ee6a835fdf32a77cf71c59cc6cdbfa",
+   "company": "国药东风总医院",
+   "title": "康复科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "e0a2b7c1dbb8c38428b437faf2cebeff",
+   "company": "国药东风总医院",
+   "title": "全科医学科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "e64acf720b9bd19d1a6ef2c18d9dd79f",
+   "company": "国药东风总医院",
+   "title": "肾脏内科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a4fdb56455487d5250a57b179a78697b",
+   "company": "国药东风总医院",
+   "title": "心血管内科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "0c9fe0279593fb36f9cdbcf03bab231e",
+   "company": "国药东风总医院",
+   "title": "重症医学科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "2d841a7950ef0cf4ea6f6ee93f4f1893",
+   "company": "国药东风总医院",
+   "title": "耳鼻咽喉科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "bebd761dd19b0ec22297b84530ee4eae",
+   "company": "国药东风总医院",
+   "title": "结直肠肛门外科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a99f18be034eefd34ef33f5bafaab115",
+   "company": "国药东风总医院",
+   "title": "神经外科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "4cbb3c5cba25a6c8b30efb6207c32f73",
+   "company": "国药东风总医院",
+   "title": "血管外科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a08842e4743fbb3e1b610a9ab85a68c0",
+   "company": "国药东风总医院",
+   "title": "眼科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "5adbaaf6da9fe8e88897cd5eeeb2f0de",
+   "company": "国药东风总医院",
+   "title": "超声医学科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a318e8e191ec15c4c0ce49302bc5d564",
+   "company": "国药东风总医院",
+   "title": "核医学科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "bd76eb1319996b41aa028c75fdce8e4e",
+   "company": "国药东风总医院",
+   "title": "内分泌代谢科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "f65fa24ef3888357785d4208f93abac3",
+   "company": "国药东风总医院",
+   "title": "妇产科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
   }
  ]
 }
