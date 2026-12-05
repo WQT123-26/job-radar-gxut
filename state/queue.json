@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-05T13:38:20",
- "count": 588,
+ "updated_at": "2026-12-05T18:51:47",
+ "count": 576,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "5e7df1064e21f4a7d50ee602094cbda4",
-   "company": "美的集团",
-   "title": "供应链体系中级专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "65a14a93e3f1dfa1f746e341915990b2",
-   "company": "美的集团",
-   "title": "成本管理中级专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "b9c80c2061a8ce3b192017687a387993",
@@ -279,50 +257,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "6df5398ad3e2256405a7e5474a588691",
-   "company": "广州奇光泛海传媒有限公司",
-   "title": "短视频编导岗（...（硕士研究生,本科生）",
-   "location": "文化艺术业",
-   "salary": "1万元以上",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11429",
-   "source": "gdufs"
-  },
-  {
-   "score": 20,
-   "dedup_key": "89d9c0dacc816eab8a3deec57c57c5bc",
-   "company": "吉林省华牧动物保健品有限公司",
-   "title": "会计",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "76662365d2c377a460f02c1f511ed8f8",
-   "company": "招商银行股份有限公司信用卡中心",
-   "title": "银行招聘（五险一金入职即缴纳）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "646099fd3346b04c5627aab678d39f20",
-   "company": "招商银行股份有限公司信用卡中心",
-   "title": "银行专员（五险一金）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "974eeece98160608724428a21058499e",
    "company": "招商银行股份有限公司信用卡中心",
    "title": "银行面签专员",
@@ -337,72 +271,6 @@
    "dedup_key": "f55db8648eb6943b944ccdac205d2ea0",
    "company": "招商银行股份有限公司信用卡中心",
    "title": "银行招聘（底薪、月度、季度、年资奖金）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "57413f5bdd99807e104b75ecb350c1fa",
-   "company": "吉林弘源金服商务服务有限公司",
-   "title": "金融产品经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "672d9773c0f9bb8a42ff6250e479411d",
-   "company": "吉林弘源金服商务服务有限公司",
-   "title": "金融助贷自媒体获客销售专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "7bae3605e92883310c2748403f703dcb",
-   "company": "吉林省中正科技有限公司",
-   "title": "业务专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "276e39008906aa471d59a65ed031dcdf",
-   "company": "吉林省汇鑫融企业管理有限公司",
-   "title": "金融销售",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "3011e79d05e9e5c94d79da003afe3223",
-   "company": "中国人寿保险股份有限公司长春市双阳支公司土顶营销服务部",
-   "title": "金融业务顾问（轻松高薪岗）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "ec103da61b2f0386f8b4cdc59e4fa949",
-   "company": "吉林省财商企业管理顾问有限公司",
-   "title": "大客户销售代表（企业咨询培训）十三薪",
    "location": "",
    "salary": "",
    "deadline": "",
