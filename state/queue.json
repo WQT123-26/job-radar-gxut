@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-05T04:36:59",
+ "updated_at": "2026-12-05T13:38:20",
  "count": 588,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "4de9698004011b931475ee5bc3cdef78",
-   "company": "美的集团",
-   "title": "电控开发中级工程师-应用",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "c3f01c227759f814cda7aafd087b57cd",
-   "company": "美的集团",
-   "title": "电气设计中级工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "5e7df1064e21f4a7d50ee602094cbda4",
@@ -301,50 +279,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "f3e0516f5dbe24dcee06fb1278da2bba",
-   "company": "南阳同昌人力资源管理有限公司",
-   "title": "河南省豫地硅材料有限公司-运营调度科技术员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d315acbbe80d00ae22746c3e3ed8bbac",
-   "company": "南阳同昌人力资源管理有限公司",
-   "title": "河南省豫地硅材料有限公司-矿长",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e26acb85d74bef7e52d1395c5ccbd58f",
-   "company": "广州奇光泛海传媒有限公司",
-   "title": "海外达人BD（...（硕士研究生,二学位,本科生）",
-   "location": "文化艺术业",
-   "salary": "1万元以上",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11423",
-   "source": "gdufs"
-  },
-  {
-   "score": 20,
-   "dedup_key": "7468336dc0ebc590f67119b865f1c9b1",
-   "company": "广州奇光泛海传媒有限公司",
-   "title": "海外社媒运营（...（硕士研究生,本科生）",
-   "location": "文化艺术业",
-   "salary": "1万元以上",
-   "deadline": "",
-   "url": "https://career.gdufs.edu.cn/job-detail?id=11436",
-   "source": "gdufs"
-  },
-  {
-   "score": 20,
    "dedup_key": "6df5398ad3e2256405a7e5474a588691",
    "company": "广州奇光泛海传媒有限公司",
    "title": "短视频编导岗（...（硕士研究生,本科生）",
@@ -353,72 +287,6 @@
    "deadline": "",
    "url": "https://career.gdufs.edu.cn/job-detail?id=11429",
    "source": "gdufs"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d3befea0cb794ee0a399f16db02adc0c",
-   "company": "拜诺维讯信息科技（上海）有限公司",
-   "title": "SDR",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8f6472fe4d76176e036d0d7a3974b9ad",
-   "company": "吉林省恒远物流有限公司",
-   "title": "会计",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "f88a2393276e40689a2225b17d0f380d",
-   "company": "北京中安国建建设集团有限公司",
-   "title": "会计",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "e0452c8dffc886979e471df23c9d629f",
-   "company": "长春金泽瑞医学科技有限公司",
-   "title": "会计",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "0a90b7e8e1c5e463cee6c15b360a3d7f",
-   "company": "吉林省华大医药有限公司",
-   "title": "医药公司会计",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "33f2ccf7b88bf5254d0a95628cb7a0a9",
-   "company": "招商银行股份有限公司信用卡中心",
-   "title": "银行招聘（入职即缴纳五险一金）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
   },
   {
    "score": 20,
@@ -6464,6 +6332,138 @@
    "dedup_key": "f65fa24ef3888357785d4208f93abac3",
    "company": "国药东风总医院",
    "title": "妇产科医师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "913be5469203f6d3d0cd2da05e66829b",
+   "company": "江西旭昇电子股份有限公司",
+   "title": "智能制造与电气自动化",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "ce8c7a37b45b78a37148ef922a5b39cd",
+   "company": "广州产业投资控股集团有限公司",
+   "title": "纪检监察岗",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "cebe6194baea616ba786988d298557cd",
+   "company": "广东伙石头科技有限公司",
+   "title": "Android开发工程师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "7e5cc1d4e395ec52834e96c8f2bc9ce7",
+   "company": "Horizon Robotics",
+   "title": "AI Agent开发工程师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "929c2253cbd9742283012a44cdf7693b",
+   "company": "Horizon Robotics",
+   "title": "仿真动力学模型研发工程师/专家",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "70895d481c8192f6ada1935d4d14f878",
+   "company": "Horizon Robotics",
+   "title": "自动驾驶测试开发工程师（仿真方向）",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "9f4475d5ac6f8d613c037f1ed8d4e941",
+   "company": "Horizon Robotics",
+   "title": "自动驾驶测试开发工程师（算法方向）",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "8d92885e5e67029c8dce33dcac3bdddf",
+   "company": "北京麓知人工智能科技有限公司",
+   "title": "高级测试工程师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "f90db76fee67de19192f957c597950cb",
+   "company": "北京东方雨虹防水技术股份有限公司",
+   "title": "AI材料研发工程师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "c2dc3040eadc045126d839361afbf6b6",
+   "company": "北京热景生物技术股份有限公司",
+   "title": "多肽计算研究员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a4a754bf37f5ab4a32ebf83a003fe5ee",
+   "company": "北京谦合益邦云信息技术有限公司",
+   "title": "通信库开发工程师",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "72f5feac8d55ecd90385dfd8575f1c08",
+   "company": "能良电商",
+   "title": "财务总经理",
    "location": "",
    "salary": "",
    "deadline": "",
