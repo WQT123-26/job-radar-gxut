@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-06T13:50:27",
- "count": 567,
+ "updated_at": "2026-12-06T18:48:00",
+ "count": 555,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "e2261b551761c89b8dde94126e2ce294",
-   "company": "美的集团",
-   "title": "产品工艺中级工程师-机器人",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "497a831a420f8991377de55f2e2a1199",
-   "company": "美的集团",
-   "title": "电机开发高级工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "936ee6857eab76a4135deaa2a3be9f03",
@@ -213,28 +191,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "c7df8afa4a8ec8569d30102ee42e3bf8",
-   "company": "雄安人才服务有限公司",
-   "title": "运营管理岗（品牌营销）（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8d378ab082fe3204f842496580ca9fb7",
-   "company": "雄安人才服务有限公司",
-   "title": "展览管理岗（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "e49bfc68a75ea5d55570df0a9afedcc7",
    "company": "雄安人才服务有限公司",
    "title": "活动统筹岗（代招）",
@@ -367,97 +323,9 @@
   },
   {
    "score": 20,
-   "dedup_key": "0ce784e87dbb4e6ccdd4bb89b59f5d1b",
-   "company": "国药控股沈阳有限公司",
-   "title": "销售代表",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c117f3a9ed897aa2c39dba54c6038d28",
-   "company": "国药控股沈阳有限公司",
-   "title": "销售内勤",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "c3b26510a6f5d22207745e30a2664f71",
    "company": "国药控股沈阳有限公司",
    "title": "采购内勤",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "f35c045132004c672f31a8ceebc92ed1",
-   "company": "星光智能（海南）科技有限公司",
-   "title": "硬件工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "a260706362ee55c08c81b5f898cc210f",
-   "company": "西藏珠峰资源股份有限公司",
-   "title": "地质工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2ce27fb46ec78638ef4c824ad9528dcc",
-   "company": "杭州启镨晶圆半导体有限公司",
-   "title": "操作工",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "0587ba2d0e09d99bfdcbcde89f56244b",
-   "company": "广州智算信息技术有限公司",
-   "title": "会计（本科生）",
-   "location": "软件开发",
-   "salary": "6000-8000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157188",
-   "source": "gzhu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "871057889416d4f587a8a2cdac35c6d6",
-   "company": "上海微釜半导体设备有限公司",
-   "title": "TPS工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c30d4d6bd7d00a19e0a7cfa23e3f321e",
-   "company": "中数联物流科技（上海）有限公司",
-   "title": "内部审计岗",
    "location": "",
    "salary": "",
    "deadline": "",
