@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-07T15:59:38",
- "count": 588,
+ "updated_at": "2026-12-07T23:55:34",
+ "count": 576,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "9ab62f0bc28649184425062ec0c94b5f",
-   "company": "美的集团",
-   "title": "AI全栈开发中级工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "2fecca3b32b272681305fd4762f248ab",
-   "company": "美的集团",
-   "title": "售后业务经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "fc940a1fd787965e63a665c6001331bb",
@@ -147,28 +125,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "86f8e7d12468f635da9de3eb0b475290",
-   "company": "雄安人才服务有限公司",
-   "title": "舞台机械岗（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "5693b3c407667871578bf4f0a4b13735",
-   "company": "雄安人才服务有限公司",
-   "title": "运营管理岗（舞台技术）（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "9d78cedc9efb97075bb899388b68694f",
    "company": "雄安人才服务有限公司",
    "title": "观众服务岗B（代招）",
@@ -249,94 +205,6 @@
    "dedup_key": "408568fb097a1ca499f70df5718228bc",
    "company": "雄安人才服务有限公司",
    "title": "观众服务岗（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "11b772bf503c48cfc3dc21bacdbadd70",
-   "company": "深圳市保未来科技有限公司",
-   "title": "移民客户经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "44c558510e5270335f64a7779eeb41dc",
-   "company": "许昌爱秀发制品有限公司",
-   "title": "课程顾问",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "b424709528f3c729668578feede4eec4",
-   "company": "石家庄锦戎教育咨询有限公司",
-   "title": "课程顾问招生老师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "16bf6aa728ca0dd9104c97cdbd5aeddc",
-   "company": "杭州迪茉生物科技有限公司",
-   "title": "信息流编导",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "76bef11e9ca11b407f44ada0057bf925",
-   "company": "杭州迈步信息咨询有限公司",
-   "title": "行政秘书",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d39332376035cb6416afed22a52d2da7",
-   "company": "幻码星球少儿编程",
-   "title": "课程顾问",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "70c8782964b921c491aaab0ab6f2b085",
-   "company": "杭州亚大自动化有限公司",
-   "title": "招投标专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d707e94142ceb665a3ce56737e61f081",
-   "company": "南昌市星晓火校外托管服务有限公司",
-   "title": "初中理化教学负责人",
    "location": "",
    "salary": "",
    "deadline": "",
