@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-08T08:26:02",
+ "updated_at": "2026-12-08T15:48:12",
  "count": 588,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "29d3b22084c2ca263db962c319c30738",
-   "company": "美的集团",
-   "title": "研究员-智能算法",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "caf95ed8ac35179aad610f85e8c475ea",
-   "company": "美的集团",
-   "title": "基础技术中级研究员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "522e1c922c1083710f92d6744c7f0586",
@@ -103,28 +81,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "e607f33854a9ef29d0adf3184e3a7d03",
-   "company": "雄安人才服务有限公司",
-   "title": "物业工程岗（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "695e20622854e8ae8e69ca49efb7c2a6",
-   "company": "雄安人才服务有限公司",
-   "title": "运营管理岗（物业管理）（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "c07ff58a32ac699ecc2a4e64c58ff97c",
    "company": "雄安人才服务有限公司",
    "title": "运营管理岗（艺术教育）（代招）",
@@ -161,50 +117,6 @@
    "dedup_key": "408568fb097a1ca499f70df5718228bc",
    "company": "雄安人才服务有限公司",
    "title": "观众服务岗（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "4fd5d56341629638ebac8a9dde23badf",
-   "company": "广东高州农村商业银行股份有限公司",
-   "title": "金融业务类岗位（本科生）",
-   "location": "金融业",
-   "salary": "6000-8000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157191",
-   "source": "gzhu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "389948992375531072d837b0cb581d11",
-   "company": "广东高州农村商业银行股份有限公司",
-   "title": "管理培训生（硕士研究生,本科生）",
-   "location": "金融业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157190",
-   "source": "gzhu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "d68c85b9babd46e550f69b2973cc37d5",
-   "company": "重庆光禹汽车零部件有限公司",
-   "title": "商务外勤",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8aaf5cbdd4e3c5c2201aa725226603f9",
-   "company": "重庆光禹汽车零部件有限公司",
-   "title": "材料工程师",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -257,39 +169,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "1e93d4c296c69f5bbc5f13cdfa00e3f2",
-   "company": "重庆华信新材料有限公司",
-   "title": "EPP成型调机",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "16bae1c7465c5d0e6873213c08c19ac5",
-   "company": "重庆赛特制冷设备有限公司",
-   "title": "内勤",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "20b4f23cae97a527ef1750cb9ed4b288",
-   "company": "重庆赛特制冷设备有限公司",
-   "title": "注塑模钳工--邻水",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "8a74e484b72fc668cd51c9b6b9a8045e",
    "company": "重庆赛特制冷设备有限公司",
    "title": "冲压模具设计师",
@@ -298,17 +177,6 @@
    "deadline": "",
    "url": "https://www.iguopin.com/job-detail?id=",
    "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2a76426c85c851ad0ae5fd76edf6fbcb",
-   "company": "南峰集团2026校园",
-   "title": "南峰集团2026校园招聘会",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3641547",
-   "source": "scnu"
   },
   {
    "score": 20,
@@ -6464,6 +6332,138 @@
    "dedup_key": "d723af3695ba8a05e60d7de8ebc77afd",
    "company": "赤峰勤思医疗咨询服务有限公司",
    "title": "高薪招聘蒙西地区医药代表弹性工作五险一金",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "bb2f36e1d8704c56cda232361f611090",
+   "company": "湖北甾领药业有限公司",
+   "title": "工艺员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "ec1fe7645d4e9597db0935e5a2a6ea9b",
+   "company": "湖北甾领药业有限公司",
+   "title": "实验员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "a3ecd48aff7a6ea9f63bbb5b42d96aa5",
+   "company": "斯铂润能源（十堰）有限公司",
+   "title": "普工",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "c21cd6bea0d8d766e20dd4ed5941becf",
+   "company": "湖北甾领药业有限公司",
+   "title": "仪器QC",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "f0ae7deefe9e4fde966e185e4d608b58",
+   "company": "丹江口市敏思通讯营业部（个体工商户）",
+   "title": "新零售销售专员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "97f1163c0e3fece503e60dc744fa2184",
+   "company": "湖北博达家政服务有限公司",
+   "title": "医院护工",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "25e6a4f435be57fe5374ac51ef1f59e0",
+   "company": "湖北共同生物科技有限公司",
+   "title": "QC",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "e7bcfd7608b505d0251f620a9ca51cfb",
+   "company": "湖北博达家政服务有限公司",
+   "title": "保洁员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "593036d645893f4702ae80251904082f",
+   "company": "湖北共同生物科技有限公司",
+   "title": "OA",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "676e6c41c4bf52c1d6892a230534b82a",
+   "company": "湖北织雅纺织有限公司",
+   "title": "挡车工",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "408dcd07f51d417d01bdb7ca7eb8f1d2",
+   "company": "燕京啤酒（丹江口）有限公司",
+   "title": "维修技术员",
+   "location": "",
+   "salary": "",
+   "deadline": "",
+   "url": "https://www.iguopin.com/job-detail?id=",
+   "source": "iguopin"
+  },
+  {
+   "score": 20,
+   "dedup_key": "181714e31a1eba3671cbf3ad23025814",
+   "company": "湖北织雅纺织有限公司",
+   "title": "辅助工",
    "location": "",
    "salary": "",
    "deadline": "",
