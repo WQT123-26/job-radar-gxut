@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-08T15:48:12",
- "count": 588,
+ "updated_at": "2026-12-08T21:59:44",
+ "count": 576,
  "items": [
-  {
-   "score": 30,
-   "dedup_key": "522e1c922c1083710f92d6744c7f0586",
-   "company": "美的集团",
-   "title": "电控开发中级工程师-电器",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 30,
-   "dedup_key": "3ec676cd57f691ddcac175e665e898d2",
-   "company": "美的集团",
-   "title": "机械设计工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 30,
    "dedup_key": "f5f220fd1ba18d4de2b44c03908c1ce9",
@@ -81,28 +59,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "c07ff58a32ac699ecc2a4e64c58ff97c",
-   "company": "雄安人才服务有限公司",
-   "title": "运营管理岗（艺术教育）（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "5a2fab58dcaafcc543d1c1ebe6bd28b0",
-   "company": "雄安人才服务有限公司",
-   "title": "票务营销岗（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "8bfff19db9e4bd05ae6479a89516cd6f",
    "company": "雄安人才服务有限公司",
    "title": "观众服务管理岗（代招）",
@@ -125,28 +81,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "32e5057cbf522ec0b3dec0f77e3d84df",
-   "company": "重庆光禹汽车零部件有限公司",
-   "title": "工艺工程师（骨架、泡沫、塑料件）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "3fe9d9be5d42bcaff2edf2b319ae44cc",
-   "company": "重庆光禹汽车零部件有限公司",
-   "title": "质量工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "ee2548d9dc45e140b818677b393ad2e1",
    "company": "重庆光禹汽车零部件有限公司",
    "title": "行政专员",
@@ -161,72 +95,6 @@
    "dedup_key": "f5b2aed138a042f9a8e21e6440a2152c",
    "company": "重庆光禹汽车零部件有限公司",
    "title": "机械设备维修",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8a74e484b72fc668cd51c9b6b9a8045e",
-   "company": "重庆赛特制冷设备有限公司",
-   "title": "冲压模具设计师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c7bb00d13e953b51361b397600a17948",
-   "company": "12月4日”粤聚英才、粤见未来“粤港澳大湾区青年人才对接会 ——电子信息专场",
-   "title": "12月4日”粤聚英才、粤见未来“粤港澳大湾区青年人才对接会 ——电子信息专场",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3641438",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8a536377dd3740038adb36be4699fcb8",
-   "company": "中共四川省委党校（四川行政学院）2027年公开",
-   "title": "中共四川省委党校（四川行政学院）2027年公开招聘教研人员公告",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3640698",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "355625524fa0bc273df90f7112d9c31e",
-   "company": "北京城市排水集团有限责任公司（含北京子公司） 2027年校园",
-   "title": "北京城市排水集团有限责任公司（含北京子公司） 2027年校园招聘简章",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3640232",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "7fa44b7923211f9d9e5ab15f7a315529",
-   "company": "中铝中州铝业有限公司",
-   "title": "爆破工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "198543b361ddb8dc7580a3fd97ac9846",
-   "company": "中铝中州铝业有限公司",
-   "title": "机电工程师",
    "location": "",
    "salary": "",
    "deadline": "",
