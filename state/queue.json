@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-10T11:25:18",
- "count": 588,
+ "updated_at": "2026-12-10T20:03:28",
+ "count": 576,
  "items": [
-  {
-   "score": 20,
-   "dedup_key": "831c0f41bd204a8133fa0d53481aacaa",
-   "company": "中铝中州铝业有限公司",
-   "title": "地压防治工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2f7f5621905f7b9d946d5cb8a49df570",
-   "company": "中铝中州铝业有限公司",
-   "title": "防治水工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 20,
    "dedup_key": "f6b7a5c8b61cf3da12e02700b1265dc5",
@@ -51,28 +29,6 @@
    "dedup_key": "1c4dc7ea0f92dde6e54a84fd9e4dc653",
    "company": "中铝中州铝业有限公司",
    "title": "采矿工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "7f46466b4d723e89a732b45e6fed3a8c",
-   "company": "湖北三江航天红林探控有限公司",
-   "title": "软件开发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8f198b7396e06a8bbd66645f56efb94b",
-   "company": "湖北三江航天红林探控有限公司",
-   "title": "电气设计师",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -114,17 +70,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "49ff426f9b4da9229eeb9d9a5993087c",
-   "company": "广东省广晟大宝山铜业股份有限公司",
-   "title": "人事档案管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "d536959463f51062fed58a4f81d149d5",
    "company": "湖北三江航天红林探控有限公司",
    "title": "射频设计师",
@@ -136,64 +81,9 @@
   },
   {
    "score": 20,
-   "dedup_key": "306e95436aa5c7f388c94d29dfa5d968",
-   "company": "北京其然科技有限公司",
-   "title": "财务会计",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2ea1bc14882376e4e0c42efc2dc4a1b8",
-   "company": "北京其然科技有限公司",
-   "title": "ERP实施及维护",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "7c2adbea1f35bbf64e101a9bace2a297",
    "company": "北京其然科技有限公司",
    "title": "投资分析师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "1e9befbb8d3f1df98ce212fc0019f70e",
-   "company": "三己（成都）文化传媒有限公司",
-   "title": "AI游戏场景模型师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "223baf3c7e676a4ffdb2b46dcd46fe21",
-   "company": "雄安人才服务有限公司",
-   "title": "运营管理岗（营销管理）（代招）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "99a03dd05c8f802574e4b9acbc3562c2",
-   "company": "雄安人才服务有限公司",
-   "title": "舞台技术（音响）(代招)",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -249,28 +139,6 @@
    "dedup_key": "df8b2cd57c86febfa92399ef52916f60",
    "company": "雄安人才服务有限公司",
    "title": "工程环境岗(代招)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "b13ef2b69b2b8a7e3950fcaeb7dc845f",
-   "company": "杭州杭氧透平机械有限公司",
-   "title": "技术研发",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2592eef61257060c3d71df34da7d3e0b",
-   "company": "杭州杭氧透平机械有限公司",
-   "title": "产品调试、安装员",
    "location": "",
    "salary": "",
    "deadline": "",
