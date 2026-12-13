@@ -1,40 +1,7 @@
 {
- "updated_at": "2026-12-13T10:09:14",
- "count": 566,
+ "updated_at": "2026-12-13T19:23:38",
+ "count": 554,
  "items": [
-  {
-   "score": 20,
-   "dedup_key": "0e7ae61c3d01ea6be07c11294040124a",
-   "company": "五矿证券有限公司",
-   "title": "运营管理岗(008610)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "2100305161041e0f15477c51e5cb2c4d",
-   "company": "四川即联科技服务有限公司",
-   "title": "售后咨询客服",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "4a911f86cb90b1f6268255a3c178a51d",
-   "company": "四川即联科技服务有限公司",
-   "title": "销售助理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 20,
    "dedup_key": "6068cbe7a065314a79b4faa57d742937",
@@ -81,28 +48,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "5d9ffbe54ae5b8562b82f33b0bc6f7fc",
-   "company": "中数联物流咨询研究（上海）有限公司",
-   "title": "咨询总监（战略规划方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c38b53edf47ee3a88f123e158795db71",
-   "company": "中数联物流咨询研究（上海）有限公司",
-   "title": "咨询业务Partner（战略规划方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "15070ed50cec76e9632f8344791deaab",
    "company": "中数联物流咨询研究（上海）有限公司",
    "title": "研究员",
@@ -139,61 +84,6 @@
    "dedup_key": "1a62adf9377a69b5c68bf276cfe68938",
    "company": "中数联物流咨询研究（上海）有限公司",
    "title": "咨询业务Partner（数字化及信息技术方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "5224124b4ea6d713b9c8e9ee47ae3073",
-   "company": "中国数联物流信息有限公司",
-   "title": "综合审理室主任（总部部门副职级）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "65d4469c2bec992a4bca5bd4d9b45a3a",
-   "company": "贵州航天林泉电机有限公司",
-   "title": "文秘",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "fa576546efa823a515875b3bafec1b8d",
-   "company": "贵州省城乡规划设计研究院有限责任公司",
-   "title": "地质灾害防治设计岗（Z20261112）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "746963c881b1458ade1b0cb7a28bc288",
-   "company": "中交疏浚（集团）股份有限公司",
-   "title": "中交疏浚海洋事业部相关岗位(J48871)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "a3428a22d60c7ad3b9b8097eff19238e",
-   "company": "中交疏浚（集团）股份有限公司",
-   "title": "东南亚区域中心商法经理、项目经理(J49400)",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -309,28 +199,6 @@
    "deadline": "",
    "url": "https://www.iguopin.com/job-detail?id=",
    "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "8563c4338fd8b79ba930c2abfb88fea8",
-   "company": "广元天立学校2026年秋",
-   "title": "广元天立学校2026年秋招聘简章",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3643991",
-   "source": "scnu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "3e97d109cfaedfd26e16b5eac6a5f8ca",
-   "company": "香港科技大学工学院具身智能机器人工学硕士项目 招生",
-   "title": "香港科技大学工学院具身智能机器人工学硕士项目 招生宣讲会线上专场",
-   "location": "广东",
-   "salary": "",
-   "deadline": "",
-   "url": "https://career.scnu.edu.cn/detail/online?id=3643945",
-   "source": "scnu"
   },
   {
    "score": 20,
