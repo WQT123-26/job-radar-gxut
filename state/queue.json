@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-14T10:55:19",
- "count": 588,
+ "updated_at": "2026-12-14T21:25:33",
+ "count": 576,
  "items": [
-  {
-   "score": 20,
-   "dedup_key": "88adc9b00165bf04fd369eef08d53b19",
-   "company": "中交疏浚（集团）股份有限公司",
-   "title": "疏浚国家中心27届校招（三维开发岗）(J48921)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "9cbec1690cd6534090dc14e0131cccae",
-   "company": "中交疏浚（集团）股份有限公司",
-   "title": "疏浚国家中心27届校招（科研开发岗（深海采矿装备、海洋工程装备研发方向））(J48922)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 20,
    "dedup_key": "f81acf364083d5deffbc5c55ab593f50",
@@ -70,50 +48,6 @@
   },
   {
    "score": 20,
-   "dedup_key": "3f59d60317bdfe35fb3a0efc68688f28",
-   "company": "汕头市澄海区溪南东社造纸厂",
-   "title": "福建漳州区域业务经理（本科生）",
-   "location": "纸制品制造",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157201",
-   "source": "gzhu"
-  },
-  {
-   "score": 20,
-   "dedup_key": "38f344df150e3fa5f02b36e480092f0d",
-   "company": "国投生物科技投资有限公司",
-   "title": "工艺质量岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c3669b5026c58f3d14971e2cfdab780a",
-   "company": "国电投核电技术服务有限公司",
-   "title": "培训管理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "c620d9054ce5dec00febb9085d7a6178",
-   "company": "国电投核电技术服务有限公司",
-   "title": "财务管理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "9ae60018e6624d818e5db834c4ccebcc",
    "company": "国电投核电技术服务有限公司",
    "title": "科技管理",
@@ -147,75 +81,9 @@
   },
   {
    "score": 20,
-   "dedup_key": "74633da66bc0978e8fbb8e71d80c9e51",
-   "company": "adidas",
-   "title": "Manager Platform Analytics (电商平台商业分析经理）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "9dc44bc7f5e9625cfee76a25540cb928",
-   "company": "陕能新疆能源开发有限公司",
-   "title": "电气主任工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "46bbe94ecb72aaa53206046b22cb5f9b",
-   "company": "陕能新疆能源开发有限公司",
-   "title": "汽机主任工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "a80b4de765fac550c9c15ceb481af00e",
-   "company": "雄安未来产业技术研究院",
-   "title": "产业服务岗 （人工智能领域）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "420111c5d8b38181b7948f1044bdebab",
-   "company": "雄安未来产业技术研究院",
-   "title": "产业服务岗 （新材料领域）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
    "dedup_key": "9405c4f44e40f21f95f7adafa0aff0d5",
    "company": "雄安未来产业技术研究院",
    "title": "产业服务岗 （生命科学领域）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 20,
-   "dedup_key": "6c57e6aba99f7a49a53245570fa04597",
-   "company": "雄安科学园发展集团有限公司",
-   "title": "安全管理岗",
    "location": "",
    "salary": "",
    "deadline": "",
