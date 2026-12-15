@@ -2,10 +2,10 @@ name: Job Push (3x daily)
 
 on:
   schedule:
-    # 北京时间 07:30 / 12:30 / 18:30（UTC = 北京 - 8h）
-    - cron: '30 23 * * *'
-    - cron: '30 4 * * *'
-    - cron: '30 10 * * *'
+    # 北京时间 08:30 / 13:30 / 20:30（UTC = 北京 - 8h），与申论日练同节奏
+    - cron: '30 0 * * *'
+    - cron: '30 5 * * *'
+    - cron: '30 12 * * *'
   workflow_dispatch: {}
 
 concurrency:

@@ -88,7 +88,7 @@ def push_into_pool(pool: list, new_items: list, seen: set, cap: int = 600) -> li
 def slot_label(now: datetime = None) -> str:
     """按北京时间（UTC+8）判断当前推送时段标签
 
-    GitHub Actions runner 默认 UTC 时区：北京 07:30 = UTC 23:30，
+    GitHub Actions runner 默认 UTC 时区：北京 08:30 = UTC 00:30，
     若不换算会被误标为「晚间」，因此这里显式做 +8 小时换算。
     """
     now = now or (datetime.utcnow() + timedelta(hours=8))

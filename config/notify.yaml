@@ -12,9 +12,9 @@ push:
 
 # 三个时段（北京时间），用于日志与邮件标题标识
 slots:
-  morning: "07:30"
-  noon: "12:30"
-  evening: "18:30"
+  morning: "08:30"
+  noon: "13:30"
+  evening: "20:30"
 
 notify:
   email:
