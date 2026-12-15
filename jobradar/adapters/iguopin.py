@@ -37,6 +37,8 @@ _IGP_HOST = "https://gp-api.iguopin.com"
 DEFAULT_KEYWORDS = [
     "自动化", "电气", "仪器仪表", "测控", "嵌入式", "硬件工程师",
     "测试工程师", "设备工程师", "工艺工程师", "管培生",
+    # 2026-12-15 追加：扩大覆盖面（仪表/技术员/储备干部是本科应届常投方向）
+    "仪表", "技术员", "储备干部", "应届生",
 ]
 
 
@@ -117,11 +119,15 @@ class IguopinAdapter:
         kws = self.cfg.get("keywords") or DEFAULT_KEYWORDS
         self.keywords = [k for k in kws if k]
         self.pages = int(self.cfg.get("pages", 2))
+        # 请求间隔（秒）：国聘对高频请求会返回空列表，加节流才稳定
+        self.sleep = float(self.cfg.get("sleep", 1.0))
         self.page_size = int(self.cfg.get("page_size", 20))
 
     def _one_page(self, keyword: str, page: int) -> list:
+        # is_graduates=True 是关键：不带这个参数，接口默认混排社招岗（实测 20 条里 0 条校招）
         payload = _json.dumps({"search": {"page": page, "page_size": self.page_size,
-                                          "keyword": keyword, "with_offline": True}})
+                                          "keyword": keyword, "with_offline": True,
+                                          "is_graduates": True}})
         r = requests.post(_IGP_HOST + self.PATH, data=payload.encode("utf-8"),
                           headers=_igp_headers("POST", self.PATH), timeout=25)
         r.raise_for_status()
@@ -163,12 +169,14 @@ class IguopinAdapter:
         jobs, seen = [], set()
         for kw in self.keywords:
             for page in range(1, self.pages + 1):
+                if jobs and self.sleep:
+                    _time.sleep(self.sleep)      # 节流：太密集会被返回空
                 try:
                     rows = self._one_page(kw, page)
                 except Exception:
-                    break
+                    break                        # 这个关键词失败，换下一个
                 if not rows:
-                    break
+                    break                        # 这个关键词翻到底，换下一个
                 for row in rows:
                     if not self._is_campus(row):
                         continue
