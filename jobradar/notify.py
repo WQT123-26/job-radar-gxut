@@ -91,7 +91,11 @@ def build_daily_html(items: list, pages_url: str = "") -> str:
             f"<td>{it.get('location', '')}</td>"
             f"<td>{it.get('salary', '')}</td>"
             f"<td>{it.get('deadline', '长期有效')}</td>"
-            f"<td><a href='{it.get('url', '#')}'>投递</a><br>"
+            f"<td><a href='{it.get('url', '#')}'>投递</a>"
+            + (f" <a href='{pages_url}#job={it.get('dedup_key', '')}' "
+               f"style='font-size:11px;color:#57606a'>标记</a>"
+               if pages_url and it.get("dedup_key") else "")
+            + "<br>"
             f"{platform_links(it.get('title', ''), it.get('location', ''), it.get('company', ''))}</td>"
             "</tr>"
         )
@@ -120,7 +124,10 @@ def build_daily_html(items: list, pages_url: str = "") -> str:
                  f"<p style='font-size:12px;color:#666'>BOSS / 前程无忧 / 智联对机器访问有拦截，"
                  f"抓不到结构化列表；点上面按钮用你自己的登录态搜，能看到的岗位更全。</p>")
 
-    link = f"<p><a href='{pages_url}'>网页版工作台</a></p>" if pages_url else ""
+    link = (f"<p><a href='{pages_url}'>网页版工作台</a>"
+            f"　<span style='font-size:12px;color:#666'>"
+            f"投过的点「标记」标掉，工作台会置灰并计入已投清单（只存本机浏览器）</span></p>"
+            if pages_url else "")
     return f"""
     <h3>今日推荐岗位（{datetime.now():%Y-%m-%d}）　共 {len(items)} 个</h3>
     <table border='1' cellpadding='6' style='border-collapse:collapse;font-size:13px'>
