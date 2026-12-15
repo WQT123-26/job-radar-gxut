@@ -10,14 +10,25 @@ h1{font-size:1.4em} table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border:1px solid #d0d7de;padding:6px 10px;text-align:left}
 th{background:#f6f8fa} tr:nth-child(even){background:#fafbfc}
 .badge{display:inline-block;background:#0969da;color:#fff;border-radius:12px;padding:2px 10px;font-size:12px;margin-left:8px}
+tr.done{opacity:.45} tr.done td:nth-child(4){text-decoration:line-through}
+tr.flash{background:#fff8c5 !important}
+.bar{margin:12px 0;padding:10px 14px;background:#f6f8fa;border:1px solid #d0d7de;border-radius:6px;font-size:14px}
+button{padding:5px 12px;border:1px solid #d0d7de;background:#fff;border-radius:6px;cursor:pointer;font-size:13px;margin-left:8px}
+button:hover{background:#f3f4f6}
+input.mark{cursor:pointer;width:16px;height:16px}
 </style>
 </head>
 <body>
-<h1>🎯 求职雷达工作台 <span class="badge">更新 2026-12-14T21:25:33</span></h1>
-<h2>今日岗位池（12）</h2>
+<h1>🎯 求职雷达工作台 <span class="badge">更新 2026-12-15T07:51:41</span></h1>
+<div class="bar">已标记投递 <b id="cnt">0</b> 个
+  <button onclick="exportTxt()">导出已投清单</button>
+  <button onclick="clearAll()">清空标记</button>
+  <span style="color:#57606a;font-size:12px;margin-left:6px">标记只存本机浏览器，换设备不同步</span>
+</div>
+<h2>今日岗位池（10）</h2>
 <table>
-<tr><th>评分</th><th>公司</th><th>岗位</th><th>地点</th><th>薪资</th><th>截止</th><th>链接</th></tr>
-<tr><td>20</td><td>中交疏浚（集团）股份有限公司</td><td>疏浚国家中心27届校招（三维开发岗）(J48921)</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>中交疏浚（集团）股份有限公司</td><td>疏浚国家中心27届校招（科研开发岗（深海采矿装备、海洋工程装备研发方向））(J48922)</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>汕头市澄海区溪南东社造纸厂</td><td>福建漳州区域业务经理（本科生）</td><td>纸制品制造</td><td>8000-10000元/月</td><td>长期有效</td><td><a href='https://jy.gzhu.edu.cn/job-detail?id=157201' target='_blank'>投递</a></td></tr><tr><td>20</td><td>国投生物科技投资有限公司</td><td>工艺质量岗</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>国电投核电技术服务有限公司</td><td>培训管理</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>国电投核电技术服务有限公司</td><td>财务管理</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>adidas</td><td>Manager Platform Analytics (电商平台商业分析经理）</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>陕能新疆能源开发有限公司</td><td>电气主任工程师</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>陕能新疆能源开发有限公司</td><td>汽机主任工程师</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>雄安未来产业技术研究院</td><td>产业服务岗 （人工智能领域）</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>雄安未来产业技术研究院</td><td>产业服务岗 （新材料领域）</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr><tr><td>20</td><td>雄安科学园发展集团有限公司</td><td>安全管理岗</td><td></td><td>面议</td><td>长期有效</td><td><a href='https://www.iguopin.com/job-detail?id=' target='_blank'>投递</a></td></tr>
+<tr><th>已投</th><th>评分</th><th>公司</th><th>岗位</th><th>地点</th><th>薪资</th><th>截止</th><th>链接</th></tr>
+<tr data-key='e89bdfd0656b71adaf9e069e0d6dfca4'><td><input type='checkbox' class='mark' title='标记已投'></td><td>93</td><td>廊坊晶正光电技术有限公司</td><td>助理工程师</td><td>廊坊-大厂回族自治县</td><td>6000-8000元/月</td><td>2027-01-06</td><td><a href='https://www.iguopin.com/job-detail?id=221685451273012713' target='_blank'>投递</a></td></tr><tr data-key='701a1be18576ff3f25d99f1f30a80eab'><td><input type='checkbox' class='mark' title='标记已投'></td><td>76</td><td>中国东方电气集团有限公司</td><td>质量检验（工程技术）</td><td>广州</td><td>面议</td><td>2027-02-28</td><td><a href='https://www.iguopin.com/job-detail?id=217644450896152013' target='_blank'>投递</a></td></tr><tr data-key='87ac144b98bdeb4cb0d22c4ff7fc8427'><td><input type='checkbox' class='mark' title='标记已投'></td><td>75</td><td>中国东方电气集团有限公司</td><td>设计岗（智慧）</td><td>成都-金牛区</td><td>8000-13000元/月</td><td>2027-02-24</td><td><a href='https://www.iguopin.com/job-detail?id=228905411439235066' target='_blank'>投递</a></td></tr><tr data-key='bdc128ab4ead1f42ee5c813137551c00'><td><input type='checkbox' class='mark' title='标记已投'></td><td>68</td><td>猛士科技（襄阳）有限公司</td><td>整车设计-底盘开发-猛士汽车</td><td>武汉-蔡甸区</td><td>13000-16000元/月</td><td>2026-12-17</td><td><a href='https://www.iguopin.com/job-detail?id=227446870090188953' target='_blank'>投递</a></td></tr><tr data-key='9e22d02db4f6e026c42d66122c65994c'><td><input type='checkbox' class='mark' title='标记已投'></td><td>66</td><td>丹东东方测控技术股份有限公司</td><td>电源研发工程师</td><td>丹东-振兴区</td><td>面议</td><td>2027-01-31</td><td><a href='https://www.iguopin.com/job-detail?id=225702216273495430' target='_blank'>投递</a></td></tr><tr data-key='74dee989f2e9e4d57093736d4b6b5150'><td><input type='checkbox' class='mark' title='标记已投'></td><td>62</td><td>中国机械工业集团有限公司</td><td>售后工程师</td><td>重庆</td><td>面议</td><td>2027-02-17</td><td><a href='https://www.iguopin.com/job-detail?id=227630558157474981' target='_blank'>投递</a></td></tr><tr data-key='45c9ed54f2f6d7691310d599305534d5'><td><input type='checkbox' class='mark' title='标记已投'></td><td>58</td><td>质能聚变（深圳）科学工程有限公司</td><td>外协工程落地对接工程师</td><td>深圳-福田区</td><td>面议</td><td>2026-12-31</td><td><a href='https://www.iguopin.com/job-detail?id=228030995088018581' target='_blank'>投递</a></td></tr><tr data-key='2e498b49fb11148b13bf11d07f620dd4'><td><input type='checkbox' class='mark' title='标记已投'></td><td>58</td><td>中电科思仪科技股份有限公司</td><td>硬件测试工程师</td><td>青岛-黄岛区</td><td>面议</td><td>2027-01-30</td><td><a href='https://www.iguopin.com/job-detail?id=229328431005827100' target='_blank'>投递</a></td></tr><tr data-key='dcd4879d83da7bd056ac9283b9f9bf05'><td><input type='checkbox' class='mark' title='标记已投'></td><td>58</td><td>恒力重工集团有限公司</td><td>电气技术员/班长/助工/工程师</td><td>大连-瓦房店市</td><td>面议</td><td>2027-03-02</td><td><a href='https://www.iguopin.com/job-detail?id=229803825416901169' target='_blank'>投递</a></td></tr><tr data-key='fd1492c7ddf31206e39aef1a0493afda'><td><input type='checkbox' class='mark' title='标记已投'></td><td>58</td><td>海南国际商业航天发射有限公司</td><td>供电组技术区操作手</td><td>文昌</td><td>面议</td><td>2026-12-31</td><td><a href='https://www.iguopin.com/job-detail?id=228942184395571215' target='_blank'>投递</a></td></tr>
 </table>
 <h2>投递状态跟踪</h2>
 <table>
@@ -25,5 +36,59 @@ th{background:#f6f8fa} tr:nth-child(even){background:#fafbfc}
 
 </table>
 <p style="color:#57606a">由 GitHub Actions 每日自动更新 · 广西科技大学 27 届仪器自动化求职雷达</p>
+<script>
+const K = "jr_applied_v1";
+let applied = [];
+try { applied = JSON.parse(localStorage.getItem(K) || "[]"); } catch (e) { applied = []; }
+
+function sync() {
+  document.querySelectorAll("tr[data-key]").forEach(function (tr) {
+    var on = applied.indexOf(tr.dataset.key) >= 0;
+    tr.classList.toggle("done", on);
+    var cb = tr.querySelector("input.mark");
+    if (cb) cb.checked = on;
+  });
+  var c = document.getElementById("cnt");
+  if (c) c.textContent = applied.length;
+}
+document.addEventListener("change", function (e) {
+  if (!e.target.classList.contains("mark")) return;
+  var tr = e.target.closest("tr[data-key]");
+  if (!tr) return;
+  var k = tr.dataset.key;
+  if (e.target.checked) { if (applied.indexOf(k) < 0) applied.push(k); }
+  else { applied = applied.filter(function (x) { return x !== k; }); }
+  localStorage.setItem(K, JSON.stringify(applied));
+  sync();
+});
+function exportTxt() {
+  var out = [];
+  document.querySelectorAll("tr[data-key]").forEach(function (tr) {
+    if (applied.indexOf(tr.dataset.key) < 0) return;
+    var td = tr.querySelectorAll("td");
+    out.push([td[2] ? td[2].textContent : "", td[3] ? td[3].textContent : "",
+              td[7] && td[7].querySelector("a") ? td[7].querySelector("a").href : ""].join("\t"));
+  });
+  if (!out.length) { alert("还没有标记任何岗位"); return; }
+  var blob = new Blob(["公司\t岗位\t链接\n" + out.join("\n")], { type: "text/plain;charset=utf-8" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "已投岗位清单.txt";
+  a.click();
+}
+function clearAll() {
+  if (!confirm("清空本机所有已投标记？")) return;
+  applied = []; localStorage.setItem(K, "[]"); sync();
+}
+window.addEventListener("load", function () {
+  sync();
+  if (location.hash.indexOf("#job=") === 0) {
+    var k = decodeURIComponent(location.hash.slice(5));
+    var tr = document.querySelector('tr[data-key="' + k + '"]');
+    if (tr) { tr.scrollIntoView({ block: "center" }); tr.classList.add("flash");
+              setTimeout(function () { tr.classList.remove("flash"); }, 2600); }
+  }
+});
+</script>
 </body>
 </html>
