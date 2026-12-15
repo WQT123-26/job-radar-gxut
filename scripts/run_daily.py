@@ -12,8 +12,10 @@
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime
 
@@ -47,7 +49,15 @@ QUEUE_PATH = os.path.join(STATE_DIR, "queue.json")
 SEEN_PATH = os.path.join(STATE_DIR, "seen_keys.txt")
 
 
-def main() -> int:
+ZERO_WIDTH = re.compile(r"[\u200b-\u200f\ufeff\u00ad]")
+
+
+def clean_text(v) -> str:
+    """清理标题/公司名里的零宽字符与多余空白（源站常混入 \u200b，会让同名岗位变成两条）"""
+    return re.sub(r"\s+", " ", ZERO_WIDTH.sub("", str(v or ""))).strip()
+
+
+def main(dry_run: bool = False) -> int:
     os.makedirs(STATE_DIR, exist_ok=True)
 
     profile = load_profile()
@@ -73,6 +83,12 @@ def main() -> int:
     candidates = []
     skipped_seen = 0
     for job in raw_jobs:
+        job = dict(job)
+        job["title"] = clean_text(job.get("title"))
+        job["company"] = clean_text(job.get("company"))
+        job["location"] = clean_text(job.get("location"))
+        if not job["title"] or not job["company"]:
+            continue
         key = dedup_key(job)
         if key in seen:
             skipped_seen += 1
@@ -82,14 +98,43 @@ def main() -> int:
         candidates.append({"score": score_job(job, profile, registry),
                            "dedup_key": key, **job})
 
+    # 池内历史条目的 score 是旧算法算的（全部同分 20），每次进来先按新规则重算并剔除失效项
+    rescored = []
+    for it in pool:
+        it["title"] = clean_text(it.get("title"))
+        it["company"] = clean_text(it.get("company"))
+        it["location"] = clean_text(it.get("location"))
+        if veto(it, profile):
+            continue
+        it["score"] = score_job(it, profile, registry)
+        if int(it["score"]) <= 0:
+            continue
+        rescored.append(it)
+    pool = sorted(rescored, key=lambda x: -int(x.get("score", 0)))
+    print(f"[info] pool rescored: {len(pool)} kept (veto/expired dropped)")
+
     pool = push_into_pool(pool, candidates, seen, cap=pool_cap)
+    delta = len(pool) - pool_before
     print(f"[info] pool: {pool_before} -> {len(pool)} "
-          f"(+{len(pool) - pool_before} new, {skipped_seen} already pushed)")
+          f"({'+' if delta >= 0 else ''}{delta}，其中新入库 {len(candidates)} 条，"
+          f"{skipped_seen} 条已推送过)")
 
     # 3) 取本批
     batch, remaining = take_batch(pool, batch_size, max_same_company, max_same_city)
     label = slot_label()
     print(f"[info] {label} batch: {len(batch)} jobs, {len(remaining)} left in pool")
+
+    if dry_run:
+        print(f"\n[dry-run] {label} 本批 {len(batch)} 条（不写盘 / 不发信）：")
+        for i, j in enumerate(batch, 1):
+            print(f"  {i:2d}. [{j.get('location') or '未知城市'}] {j.get('title')} | "
+                  f"{j.get('company')} | {j.get('salary') or '面议'} | {j.get('score')}分 | 截止 {j.get('deadline') or '-'}")
+        dist = {}
+        for j in batch:
+            dist[j.get("location") or "未知"] = dist.get(j.get("location") or "未知", 0) + 1
+        print(f"[dry-run] 地域分布：{dist}")
+        print(f"[dry-run] 池内剩余：{len(remaining)} 条，可支撑 {len(remaining) // max(batch_size, 1)} 批")
+        return 0
 
     soon = deadline_soon(raw_jobs, days=3)
 
@@ -147,4 +192,7 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    ap = argparse.ArgumentParser(description="求职雷达 · 每日多次推送")
+    ap.add_argument("--dry-run", action="store_true", help="只打印本批会推什么，不写盘不发信")
+    args = ap.parse_args()
+    raise SystemExit(main(dry_run=args.dry_run))
