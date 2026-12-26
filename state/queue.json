@@ -1,51 +1,7 @@
 {
- "updated_at": "2026-12-26T06:25:10",
- "count": 455,
+ "updated_at": "2026-12-26T11:51:38",
+ "count": 445,
  "items": [
-  {
-   "score": 12,
-   "dedup_key": "1656a85362a9a8cfc735bcdfb4b4263e",
-   "company": "中交疏浚（集团）股份有限公司",
-   "title": "疏浚国家中心27届校招（AI算法工程师）(J48920)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "afa33f3971e22b0851c4020662d1618c",
-   "company": "国电投核电技术服务有限公司",
-   "title": "行政与外事管理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "fbd1e6f24473351ff2505d592870a1a1",
-   "company": "雄安科学园发展集团有限公司",
-   "title": "科技研发A岗（北斗方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "e3073c1d90f6bb7140add3935963db6d",
-   "company": "雄安科学园发展集团有限公司",
-   "title": "科技研发B岗（无人机方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "942c184a6f074a0755d57fa29e8f9785",
@@ -103,75 +59,9 @@
   },
   {
    "score": 12,
-   "dedup_key": "d17687209be60284b495bf4c6c21bfde",
-   "company": "安徽奈特印务有限公司",
-   "title": "一线生产工人",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "598a6bec6dbcc1ae4343dfed48d81f30",
-   "company": "安徽全中人力资源服务有限公司",
-   "title": "保洁员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "958b76b803ae75a60cbce0635938368e",
-   "company": "安徽全中人力资源服务有限公司",
-   "title": "促销员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
    "dedup_key": "ff884aad382e8c4b9d908f0822063379",
    "company": "安徽全中人力资源服务有限公司",
    "title": "生鲜工",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "048323416deafdeb860186b5e8ef6f97",
-   "company": "马鞍山凡荣新材料有限公司",
-   "title": "生产辅助工",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "834e583a6fb4d24fb6d055c66508ce1c",
-   "company": "马鞍山凡荣新材料有限公司",
-   "title": "机修工",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "9edfd79790e593927e77434ef577f4cf",
-   "company": "中乐通信科技有限公司",
-   "title": "质检员",
    "location": "",
    "salary": "",
    "deadline": "",
