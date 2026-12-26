@@ -1,34 +1,12 @@
 {
-  "updated_at": "2026-12-26T11:51:38",
+  "updated_at": "2026-12-26T17:49:14",
   "slot": "晚间",
   "jobs": [
     {
       "score": 12,
-      "dedup_key": "1656a85362a9a8cfc735bcdfb4b4263e",
-      "company": "中交疏浚（集团）股份有限公司",
-      "title": "疏浚国家中心27届校招（AI算法工程师）(J48920)",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "afa33f3971e22b0851c4020662d1618c",
-      "company": "国电投核电技术服务有限公司",
-      "title": "行政与外事管理",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "fbd1e6f24473351ff2505d592870a1a1",
+      "dedup_key": "942c184a6f074a0755d57fa29e8f9785",
       "company": "雄安科学园发展集团有限公司",
-      "title": "科技研发A岗（北斗方向）",
+      "title": "科技研发C岗",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -37,9 +15,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "e3073c1d90f6bb7140add3935963db6d",
+      "dedup_key": "0c3b64211d2235d44a60f15d0fee77f8",
       "company": "雄安科学园发展集团有限公司",
-      "title": "科技研发B岗（无人机方向）",
+      "title": "全栈工程师",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -48,20 +26,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "d17687209be60284b495bf4c6c21bfde",
-      "company": "安徽奈特印务有限公司",
-      "title": "一线生产工人",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "598a6bec6dbcc1ae4343dfed48d81f30",
+      "dedup_key": "ff884aad382e8c4b9d908f0822063379",
       "company": "安徽全中人力资源服务有限公司",
-      "title": "保洁员",
+      "title": "生鲜工",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -70,9 +37,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "958b76b803ae75a60cbce0635938368e",
-      "company": "安徽全中人力资源服务有限公司",
-      "title": "促销员",
+      "dedup_key": "46c430a3931da5e7ebf279a770e90f1c",
+      "company": "马鞍山立白日化有限公司",
+      "title": "封口工",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -81,31 +48,64 @@
     },
     {
       "score": 12,
-      "dedup_key": "048323416deafdeb860186b5e8ef6f97",
-      "company": "马鞍山凡荣新材料有限公司",
-      "title": "生产辅助工",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "834e583a6fb4d24fb6d055c66508ce1c",
-      "company": "马鞍山凡荣新材料有限公司",
-      "title": "机修工",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "9edfd79790e593927e77434ef577f4cf",
+      "dedup_key": "6fefed6c89da2eb6ddf88fc99433c959",
       "company": "中乐通信科技有限公司",
+      "title": "折弯工",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "4c6e272290478db262069076957f69f4",
+      "company": "马鞍山成宏机械制造有限公司",
+      "title": "上下料激光切割工",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "9c89f9f00bfec63701f62d545997e3a9",
+      "company": "马鞍山立白日化有限公司",
       "title": "质检员",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "e916e19abae41b639af89f946efed278",
+      "company": "圣戈班管道系统有限公司",
+      "title": "消防中控室监管员",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "626eafeffb88b6e2a69aff80a0662d27",
+      "company": "淮南市富华服饰有限公司",
+      "title": "样衣工",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "04d101aa9d9115cec46b3a80e69445de",
+      "company": "安徽凌玮新材料科技有限公司",
+      "title": "维修工",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -113,8 +113,8 @@
       "source": "iguopin"
     }
   ],
-  "pool_remaining": 445,
+  "pool_remaining": 435,
   "source_errors": [],
-  "raw_count": 536,
+  "raw_count": 211,
   "fresh_count": 10
 }
