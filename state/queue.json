@@ -1,62 +1,7 @@
 {
- "updated_at": "2026-12-27T11:58:17",
- "count": 415,
+ "updated_at": "2026-12-27T18:13:08",
+ "count": 405,
  "items": [
-  {
-   "score": 12,
-   "dedup_key": "d7c5b57b74e442f3ea64fcfdcb7b7bc8",
-   "company": "山西鹏飞集团有限公司",
-   "title": "生产计划经理-山西孝义",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "f4450d6e6e4b8cdf3b25d44d49f28eca",
-   "company": "京东集团",
-   "title": "数据标注",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "48ae20c63dcbd2e9c195a3f51852b2a1",
-   "company": "国药集团上海医疗器械有限公司",
-   "title": "运营专员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "0572b6d8b9328780dfe6875a4af7aa15",
-   "company": "雄安高新区建设发展有限公司",
-   "title": "招商岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "14ab669b8f239d1d004c02a693b3af7e",
-   "company": "雄安高新区建设发展有限公司",
-   "title": "运营管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "8fe6b9f2f39c4a036d01008c2d97c527",
@@ -172,61 +117,6 @@
    "dedup_key": "d8580f19b004bb2f2f4d4794e2d314d1",
    "company": "雄安高新区建设发展有限公司",
    "title": "审计管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "97caa80e016dedcac93731cf2d5d0676",
-   "company": "路博润管理(上海)有限公司",
-   "title": "IT实习生",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "e3768aae7469fd80ef87dacf73be7eaa",
-   "company": "嘉实多(上海)管理有限公司",
-   "title": "物流专员-运输&仓储",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "ee38bf7287ad727f485afa7e8a7cc987",
-   "company": "上海轩邑",
-   "title": "储能BMS工程师（调试）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "07a208a72296be14b7fb340ba043d5c4",
-   "company": "上海宇量昇科技有限公司",
-   "title": "工业工程助理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "9a243546fe8b6289fc7084dd7529b2a4",
-   "company": "安徽曦融兆波科技有限公司",
-   "title": "采购员（工业CT）",
    "location": "",
    "salary": "",
    "deadline": "",
