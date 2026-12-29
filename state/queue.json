@@ -1,100 +1,12 @@
 {
- "updated_at": "2026-12-29T07:32:38",
- "count": 388,
+ "updated_at": "2026-12-29T13:50:28",
+ "count": 382,
  "items": [
-  {
-   "score": 12,
-   "dedup_key": "56411f7a2da2c5102e82550ec8ca3d4a",
-   "company": "雄安高新区建设发展有限公司",
-   "title": "采购管理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "294c27a1c87764ce9e32fe9b060bd273",
-   "company": "雄安高新区建设发展有限公司",
-   "title": "投融资管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "d8580f19b004bb2f2f4d4794e2d314d1",
    "company": "雄安高新区建设发展有限公司",
    "title": "审计管理岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "fd6fdf1766845cda596791955f43d91b",
-   "company": "Cupshe",
-   "title": "人才发展/组织发展（集团COE）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "910b67cc2e18b3d4521ad7669a3fc270",
-   "company": "顺丰速运集团（上海）速运有限公司",
-   "title": "总部经营分析",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "80bb7a77cbf986c3f8bcfa2c1c57cf73",
-   "company": "昭阳国际货运集团",
-   "title": "分公司/代表处负责人",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "4e002073409db6593d01b0f4caed1e40",
-   "company": "地中海捷运物流（上海）有限公司",
-   "title": "实施经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "1f2d7bebda21523d75e592dc60daa73b",
-   "company": "上海亚储物流有限公司",
-   "title": "仓储经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "447b4ae578551f91167fdcf9314bc629",
-   "company": "上海博翼供应链科技有限公司",
-   "title": "包装负责人",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -3850,6 +3762,20 @@
    "jd": "【岗位职责】\n1.根据GMP及岗位操作SOP完成疫苗原液及成品的规模化制备；\n2.负责参与相关制度规范、流程、SOP的制定和修订；\n3.参与工艺放大验证及工艺改进工作。\n【任职条件】\n1.本科及以上学历，生物学、药学、医学及相关专业；\n2.熟练掌握细胞培养、蛋白纯化、分子构建等实验技能。"
   },
   {
+   "score": 12,
+   "dedup_key": "6a09224e2b51b4cfc0ef31a331109acb",
+   "company": "成都生物制品研究所有限责任公司",
+   "title": "营销管理岗",
+   "location": "成都-锦江区",
+   "salary": "面议",
+   "deadline": "2027-01-31",
+   "url": "https://www.iguopin.com/job-detail?id=217765789577512487",
+   "source": "iguopin",
+   "education": "本科",
+   "tags": "本科 应届生 医学全类 药学类 工商管理类",
+   "jd": "【岗位职责】\n1.参与制定产品策略，策划学术活动，线上内容策划，跟进平台投放效果并优化；\n2.协助执行培训计划、开发培训课件；\n3.审核客户资质，建立并维护客户信息档案；\n4.负责销售合同管理、销售订单管理；\n5.负责销售预算编制、费用结算，跟进招投标流程。\n【任职条件】\n1.本科及以上学历，生物学、药学、医学、市场营销及相关专业；\n2.具有良好的沟通表达能力和合规意识，能够熟练使用办公软件，具备数据分析及报告撰写能力。"
+  },
+  {
    "score": 9,
    "dedup_key": "fc7e3d4d28fe4b55c83d0d4e3d4fe200",
    "company": "广州斯和德货运代理有限公司",
@@ -4539,6 +4465,20 @@
    "education": "本科",
    "tags": "本科 应届生 力学类（工学） 机械类 材料类",
    "jd": "1、负责船舶建造、修理、改装各类项目的生产计划编制、分解与跟进，细化各施工工序作业安排，严格把控各阶段生产节点，保障项目按期交付。\n2、统筹现场生产组织工作，合理调配内部班组、外包施工人力及设备、物料、工装资源，协调各专业工序衔接，保障生产流程顺畅高效。\n3、落实生产全过程质量管控，开展施工技术交底，配合质检、船东、船检完成各项报验工作，督促质量问题整改，提升施工一次合格率。\n4、负责现场安全生产管理，开展安全作业交底，落实高危作业管控要求，常态化排查现场安全隐患，规范作业行为，严守安全生产底线。\n5、负责现场5S文明生产管理，规范工件摆放、场地整洁、物料管理，持续优化现场作业环境，养成标准化作业习惯。\n6、做好生产成本管控，统计项目工时、材料消耗情况，严控物料浪费与无效工时，完善生产台账、例会记录及各类生产资料归档。\n7、对接设计、工艺部门，及时反馈图纸、施工工艺存在的问题，优化施工方案，稳步推进船舶建造、修理、改装各项施工工作。\n8、推进生产数智化管理工作，落实船厂数字化生产系统的数据录入、更新与维护，规范生产数据统计，配合推进智能化、信息化生产管理落地，提升生产管控精细化水平。"
+  },
+  {
+   "score": 8,
+   "dedup_key": "e2f09ac93a6da5a3f94737d0fa038925",
+   "company": "海南南谷科技有限公司",
+   "title": "客户经理助理",
+   "location": "海口",
+   "salary": "面议",
+   "deadline": "2027-02-28",
+   "url": "https://www.iguopin.com/job-detail?id=233546961960045274",
+   "source": "iguopin",
+   "education": "本科",
+   "tags": "本科 经验不限 贸易/进出口 非盈利机构 物流/仓储 银行 保险 互联网金融 政府/公共事业 其他行业 信托 证券/期货 工商管理类 财经商贸全类 电子商务类",
+   "jd": "岗位职责:\n1.协助开展国际贸易、金融市场业务拓展、客户维护与对接工作，跟进客户需求，做好日常沟通、资料传递及业务答疑，维护良好合作关系；\n2.协助开展市场调研、行业信息收集与整理，跟踪市场行情、产品动态及行业政策，完成基础数据统计、汇总及分析，撰写简易市场研判材料;\n3.协助业务项目全流程落地，包括项目材料整理、申报报审、流程跟进、底稿梳理、台账维护、资料归档等日常事务;\n4.部门安排的其他工作。\n任职要求:1.本科及以上学历，贸易、金融、经济、数学、统计、国际贸易、国际金融等相关专业优先;2.具备基础贸易、金融市场知识，了解资管业务基本逻辑，有良好的数据整理、文案撰写与逻辑思维能力;3.品行端正、遵纪守法，具备较强的学习能力、抗压能力与团队协作意识。"
   }
  ]
 }
