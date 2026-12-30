@@ -1,62 +1,7 @@
 {
- "updated_at": "2026-12-29T20:23:34",
- "count": 372,
+ "updated_at": "2026-12-30T06:59:14",
+ "count": 362,
  "items": [
-  {
-   "score": 12,
-   "dedup_key": "8784dd1ac5914a08a5af227204784c8a",
-   "company": "新疆山能化工有限公司",
-   "title": "化工生产",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "51260ddde30dc2ffb145619caf7d437c",
-   "company": "新疆山能化工有限公司",
-   "title": "化学工程与工艺",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "b0152501f8b9383b6b2eac7794a509ad",
-   "company": "广西中博联合投资集团有限公司",
-   "title": "综合业务管理岗 15-30K",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "17cc80d94d7ce8ea22d2f6ee4490b644",
-   "company": "广州虹科电子科技有限公司",
-   "title": "TOB客户经理(J10025)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "98c0919646d88742344eef04560ba13e",
-   "company": "广州虹科电子科技有限公司",
-   "title": "法务专员(J10036)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "151d4df1ba8ccb5b1eae8a34023b61bc",
@@ -81,53 +26,9 @@
   },
   {
    "score": 12,
-   "dedup_key": "1b73fd82b47090bb565fbe1ec4ec0a15",
-   "company": "海南微城未来教育学校",
-   "title": "初中人文教师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
    "dedup_key": "df42f04c2567461bf67620497b6f8650",
    "company": "广州虹科电子科技有限公司",
    "title": "AI预测性维护系统开发工程师(J10073)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "4fc543eb9796627eb8d110934303aca2",
-   "company": "北京上为咨询有限公司",
-   "title": "大客户经理自招",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "41337d1e91921c641a8a8040a795e276",
-   "company": "北京上为咨询有限公司",
-   "title": "人才测评实习生自招",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "22e6942af6807ddbc64f11a7828e05d5",
-   "company": "青岛云路先进材料技术股份有限公司",
-   "title": "攀云计划（营销）",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -183,17 +84,6 @@
    "dedup_key": "ce545f17b52955e73f4ab926bd76e3d8",
    "company": "广州虹科电子科技有限公司",
    "title": "汽车软件开发工程师(J10225)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "df32a38c8eaadaaa66ca090aa9438dc9",
-   "company": "江苏淮安苏食肉品有限公司",
-   "title": "叉车工",
    "location": "",
    "salary": "",
    "deadline": "",

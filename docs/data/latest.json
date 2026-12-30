@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T20:23:34",
-  "slot": "晚间",
+  "updated_at": "2026-12-30T06:59:14",
+  "slot": "午间",
   "jobs": [
     {
       "score": 12,
-      "dedup_key": "d8580f19b004bb2f2f4d4794e2d314d1",
-      "company": "雄安高新区建设发展有限公司",
-      "title": "审计管理岗",
+      "dedup_key": "8784dd1ac5914a08a5af227204784c8a",
+      "company": "新疆山能化工有限公司",
+      "title": "化工生产",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -15,9 +15,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "7da091351875e37ff9f9affa818e1edc",
-      "company": "极兔速递有限公司",
-      "title": "【中国】项目管理（信科PMO）-(A124157)",
+      "dedup_key": "51260ddde30dc2ffb145619caf7d437c",
+      "company": "新疆山能化工有限公司",
+      "title": "化学工程与工艺",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -26,9 +26,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "7af2e76241722dd34ca1a3b91e2a71fa",
-      "company": "上海圆通速递物流（集团）有限公司",
-      "title": "路由规划岗",
+      "dedup_key": "b0152501f8b9383b6b2eac7794a509ad",
+      "company": "广西中博联合投资集团有限公司",
+      "title": "综合业务管理岗 15-30K",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -37,64 +37,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "bbd241ddaafd81dfc7c3756d85834a28",
-      "company": "深圳市顺丰同城物流有限公司",
-      "title": "国际物流调度专员（应届毕业生可投递）",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "fe0753b9f0c5f47470d166fec9aa249b",
-      "company": "密尔克卫智能供应链服务集团股份有限公司",
-      "title": "安全经理（运输）",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "b69538828f1556ff7d16f3e94cd38026",
-      "company": "上海圆通速递物流（集团）有限公司",
-      "title": "桌面支持",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "b23f16e817363e18f5c83d522134c5d5",
-      "company": "京东物流",
-      "title": "跨境物流KA客户经理",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "08a7d76c27ebe9e572b193f5b592a685",
-      "company": "广西崇左市建卓资产经营有限公司",
-      "title": "法务岗",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "c086d95e2fcadb19c97f51b20e953210",
+      "dedup_key": "17cc80d94d7ce8ea22d2f6ee4490b644",
       "company": "广州虹科电子科技有限公司",
-      "title": "事业部助理(J10004)",
+      "title": "TOB客户经理(J10025)",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -103,9 +48,64 @@
     },
     {
       "score": 12,
-      "dedup_key": "a8d5b86431798898061fd8c239388b9c",
+      "dedup_key": "98c0919646d88742344eef04560ba13e",
       "company": "广州虹科电子科技有限公司",
-      "title": "商务拓展经理(J10023)",
+      "title": "法务专员(J10036)",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "1b73fd82b47090bb565fbe1ec4ec0a15",
+      "company": "海南微城未来教育学校",
+      "title": "初中人文教师",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "4fc543eb9796627eb8d110934303aca2",
+      "company": "北京上为咨询有限公司",
+      "title": "大客户经理自招",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "41337d1e91921c641a8a8040a795e276",
+      "company": "北京上为咨询有限公司",
+      "title": "人才测评实习生自招",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "22e6942af6807ddbc64f11a7828e05d5",
+      "company": "青岛云路先进材料技术股份有限公司",
+      "title": "攀云计划（营销）",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "df32a38c8eaadaaa66ca090aa9438dc9",
+      "company": "江苏淮安苏食肉品有限公司",
+      "title": "叉车工",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -113,8 +113,8 @@
       "source": "iguopin"
     }
   ],
-  "pool_remaining": 372,
+  "pool_remaining": 362,
   "source_errors": [],
-  "raw_count": 213,
+  "raw_count": 532,
   "fresh_count": 10
 }
