@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-31T13:23:00",
- "count": 372,
+ "updated_at": "2026-12-31T20:08:43",
+ "count": 362,
  "items": [
-  {
-   "score": 13,
-   "dedup_key": "2d449ebcee2561f8d0cadfaf27bd7348",
-   "company": "中国对外贸易中心集团有限公司",
-   "title": "交通管理（本科生）",
-   "location": "商务服务业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157303",
-   "source": "gzhu"
-  },
-  {
-   "score": 13,
-   "dedup_key": "71400d9f560a7dc2aae19d10aa38b3b3",
-   "company": "中国对外贸易中心集团有限公司",
-   "title": "消防管理（本科生）",
-   "location": "商务服务业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157304",
-   "source": "gzhu"
-  },
   {
    "score": 13,
    "dedup_key": "b405dac16fc2ee31bef36eb85131de8d",
@@ -78,94 +56,6 @@
    "deadline": "",
    "url": "https://jy.gzhu.edu.cn/job-detail?id=157306",
    "source": "gzhu"
-  },
-  {
-   "score": 12,
-   "dedup_key": "65acfb15811248c84e1c102dba4011af",
-   "company": "中旅投资-中旅（咸阳）海泉湾有限公司",
-   "title": "运营岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "d7a1fa1c6229f365c9f46d04b8b313c4",
-   "company": "中旅投资-中旅城市运营服务有限公司",
-   "title": "客户服务员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "5ed5e4e6c5bed6d18ad582fcc1e06851",
-   "company": "爱康国宾集团",
-   "title": "医疗设备维修物管员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "961e30bebb3de0ff36ac24a9330543c7",
-   "company": "晖致医药有限公司",
-   "title": "医学信息沟通专员 - 哈尔滨",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "015863d77afba8269e66f9083a758753",
-   "company": "晖致医药有限公司",
-   "title": "医学信息沟通专员 辽源",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "fb8b305070b6a646c7af0d8343af4275",
-   "company": "智驾新程(上海)智能科技有限公司",
-   "title": "行车决策规划算法工程师 A228657",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "5e605aa60a8a55cbc6af9a54d34ca323",
-   "company": "朝阳小米集团有限公司",
-   "title": "小米汽车-【活水专用】多品类-数字钥匙开发",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "8336e48f1474d07667245f038a42df29",
-   "company": "北京谦合益邦云信息技术有限公司",
-   "title": "底软开发工程师（Runtime方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
   },
   {
    "score": 12,
