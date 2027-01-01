@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-31T20:08:43",
- "count": 362,
+ "updated_at": "2027-01-01T07:28:16",
+ "count": 352,
  "items": [
-  {
-   "score": 13,
-   "dedup_key": "b405dac16fc2ee31bef36eb85131de8d",
-   "company": "中国对外贸易中心集团有限公司",
-   "title": "设备管理（本科生）",
-   "location": "商务服务业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157305",
-   "source": "gzhu"
-  },
-  {
-   "score": 13,
-   "dedup_key": "f85cf4d49b6c3236c82bc45910f09bd3",
-   "company": "中国对外贸易中心集团有限公司",
-   "title": "数据分析（本科生）",
-   "location": "商务服务业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157307",
-   "source": "gzhu"
-  },
   {
    "score": 13,
    "dedup_key": "d2a3cb1883c2bbd2abbdc8ae5d8dea22",
@@ -59,50 +37,6 @@
   },
   {
    "score": 12,
-   "dedup_key": "14369d7c547f1a3bc1754a297e66ed33",
-   "company": "多点Dmall",
-   "title": "物流产品经理（英文流利）(A80742)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "f9badbc9be023b75d0cc1bd2bf4db365",
-   "company": "朝阳小米集团有限公司",
-   "title": "全屋智能产品经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "049fb34322ae8b4d1e00075b7640d21c",
-   "company": "瑞幸咖啡（北京）有限公司",
-   "title": "咖啡师-长寿凯谊广场店",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "a75edf113b075416f811b8ca461d7fa7",
-   "company": "瑞幸咖啡（北京）有限公司",
-   "title": "咖啡师-广告产业园店",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
    "dedup_key": "03c1ccb67dee25f292b471163c339e9b",
    "company": "瑞幸咖啡（北京）有限公司",
    "title": "咖啡师-绿地保税中心店",
@@ -128,39 +62,6 @@
    "dedup_key": "d8e3487ae6dba51f45dd5c90af2b65de",
    "company": "瑞幸咖啡（北京）有限公司",
    "title": "咖啡师-动力时光店",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "0339421f56228a46d58dfc909bcffb25",
-   "company": "合诚技术股份有限公司",
-   "title": "高分子材料研发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "2d45a28463269b7390f057c8b8744612",
-   "company": "珠海冠宇电池股份有限公司",
-   "title": "材料采购主任工程师（广州）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "368392fd92af3fa68a24659e8f1301bc",
-   "company": "张家港市KK实业有限公司",
-   "title": "高级商品开发-base东莞（香氛/服配/食品）",
    "location": "",
    "salary": "",
    "deadline": "",
@@ -2702,20 +2603,6 @@
    "education": "本科",
    "tags": "本科 经验不限 土木工程类",
    "jd": "职责描述：1.工程勘察技术管理工作。\n                  2.身体健康、积极向上、吃苦耐劳、有责任心。\n                  3.能适应外业工作要求。\n任职要求：1.学历要求：本科及以上学历。\n                  2.专业要求：勘查技术与工程、岩土工程、地质工程等。\n                  3.技能要求：具备较好的专业知识，具有较强的沟通协调能力和良好的团队合作精神。\n                  4.工作经验：不限。"
-  },
-  {
-   "score": 12,
-   "dedup_key": "adafbd2a9699469960fe90f8762484b7",
-   "company": "中粮佳悦（天津）有限公司",
-   "title": "中粮油脂-北方区-中粮佳悦生产部榨油厂现场作业人员",
-   "location": "天津-滨海新区",
-   "salary": "面议",
-   "deadline": "2027-01-05",
-   "url": "https://www.iguopin.com/job-detail?id=221668965141710297",
-   "source": "iguopin",
-   "education": "本科",
-   "tags": "本科 1年以内 机械类 食品科学与工程类",
-   "jd": "岗位职责:\n1.熟悉掌握榨油生产工艺和设备原理、生产操作、设备维护排查、现场执行、产品质量调整等相关知识;\n2.根据榨油厂的生产计划进行榨油生产，完成各项生产指标，确保生产安全正常运转，不断降低生产成本和费用提高产品的质量，提高班组生产业绩;\n3.按照相关质量标准和操作规范进行生产，严格控制并不断提高产品的质量，不断降低产品的质量成本和风险;\n4.排查、操作、维护消防设施;对作业场地内的物品和工具等进行管理;加强劳动防护，保持作业环境的安全和卫生，以符合环境安全、卫生和环保标准;\n5.执行设备维修计划和设备保养计划;对设备进行定时巡察、保养和维护，以确保设备的良好运转，满足生产的需要。\n任职资格:\n1.大学本科及以上学历\n2.油脂加工、机械等相关专业;\n3.身体健康，不恐高，可满足白夜倒班需求;\n4.工作态度端正，工作积极，有一定的学习能力、领悟能力和接受新事物的能力。"
   },
   {
    "score": 12,
