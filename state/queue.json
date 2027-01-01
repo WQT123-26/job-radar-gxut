@@ -1,62 +1,7 @@
 {
- "updated_at": "2027-01-01T13:53:14",
- "count": 342,
+ "updated_at": "2027-01-01T20:21:05",
+ "count": 332,
  "items": [
-  {
-   "score": 13,
-   "dedup_key": "9627ce8195da4ff7fc4e7209ff97c123",
-   "company": "中国对外贸易中心集团有限公司",
-   "title": "智慧建设（本科生）",
-   "location": "商务服务业",
-   "salary": "8000-10000元/月",
-   "deadline": "",
-   "url": "https://jy.gzhu.edu.cn/job-detail?id=157306",
-   "source": "gzhu"
-  },
-  {
-   "score": 12,
-   "dedup_key": "d8e3487ae6dba51f45dd5c90af2b65de",
-   "company": "瑞幸咖啡（北京）有限公司",
-   "title": "咖啡师-动力时光店",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "e4336e0add9803c1080346e860f07b76",
-   "company": "重庆渝指数科技有限公司",
-   "title": "出纳岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "93fe35f3e2beb395127f49517d495489",
-   "company": "国药东风总医院",
-   "title": "神经内科医师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "d9233f8fe6a17cf14a5f9c1315b757ba",
-   "company": "国药东风总医院",
-   "title": "卫生专业技术人员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "a3ee6a835fdf32a77cf71c59cc6cdbfa",
@@ -213,64 +158,9 @@
   },
   {
    "score": 12,
-   "dedup_key": "ce8c7a37b45b78a37148ef922a5b39cd",
-   "company": "广州产业投资控股集团有限公司",
-   "title": "纪检监察岗",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "cebe6194baea616ba786988d298557cd",
-   "company": "广东伙石头科技有限公司",
-   "title": "Android开发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "7e5cc1d4e395ec52834e96c8f2bc9ce7",
-   "company": "Horizon Robotics",
-   "title": "AI Agent开发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "70895d481c8192f6ada1935d4d14f878",
-   "company": "Horizon Robotics",
-   "title": "自动驾驶测试开发工程师（仿真方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
    "dedup_key": "9f4475d5ac6f8d613c037f1ed8d4e941",
    "company": "Horizon Robotics",
    "title": "自动驾驶测试开发工程师（算法方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "f90db76fee67de19192f957c597950cb",
-   "company": "北京东方雨虹防水技术股份有限公司",
-   "title": "AI材料研发工程师",
    "location": "",
    "salary": "",
    "deadline": "",
