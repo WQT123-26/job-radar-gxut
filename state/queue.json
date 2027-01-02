@@ -1,29 +1,7 @@
 {
- "updated_at": "2027-01-01T20:21:05",
- "count": 332,
+ "updated_at": "2027-01-02T06:55:41",
+ "count": 322,
  "items": [
-  {
-   "score": 12,
-   "dedup_key": "a3ee6a835fdf32a77cf71c59cc6cdbfa",
-   "company": "国药东风总医院",
-   "title": "康复科医师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "e0a2b7c1dbb8c38428b437faf2cebeff",
-   "company": "国药东风总医院",
-   "title": "全科医学科医师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "e64acf720b9bd19d1a6ef2c18d9dd79f",
@@ -150,94 +128,6 @@
    "dedup_key": "f65fa24ef3888357785d4208f93abac3",
    "company": "国药东风总医院",
    "title": "妇产科医师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "9f4475d5ac6f8d613c037f1ed8d4e941",
-   "company": "Horizon Robotics",
-   "title": "自动驾驶测试开发工程师（算法方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "c2dc3040eadc045126d839361afbf6b6",
-   "company": "北京热景生物技术股份有限公司",
-   "title": "多肽计算研究员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "a4a754bf37f5ab4a32ebf83a003fe5ee",
-   "company": "北京谦合益邦云信息技术有限公司",
-   "title": "通信库开发工程师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "6a249888ae96d8756c589358c621cf60",
-   "company": "中国东方电气集团有限公司",
-   "title": "东方能创市场经理（广西&贵州）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "a2f5ea9f8e5003cb1100c125bb518810",
-   "company": "能良电商",
-   "title": "财务负责人",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "ca54b06c931c5e27faa2f26459397740",
-   "company": "多点Dmall",
-   "title": "核算高级经理(A161499)",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "fffca896ff8eb7bf04c8ff3f61c47cbb",
-   "company": "字节跳动",
-   "title": "投资财务（投资并购交易方向）",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "b780d2e1f578853166c175080ec2295d",
-   "company": "万联易达集团",
-   "title": "财务BP（车辆）",
    "location": "",
    "salary": "",
    "deadline": "",
