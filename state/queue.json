@@ -1,29 +1,7 @@
 {
- "updated_at": "2027-01-02T12:31:31",
- "count": 312,
+ "updated_at": "2027-01-02T18:40:55",
+ "count": 302,
  "items": [
-  {
-   "score": 12,
-   "dedup_key": "0c9fe0279593fb36f9cdbcf03bab231e",
-   "company": "国药东风总医院",
-   "title": "重症医学科医师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "2d841a7950ef0cf4ea6f6ee93f4f1893",
-   "company": "国药东风总医院",
-   "title": "耳鼻咽喉科医师",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
   {
    "score": 12,
    "dedup_key": "bebd761dd19b0ec22297b84530ee4eae",
@@ -114,39 +92,6 @@
   },
   {
    "score": 12,
-   "dedup_key": "fb94f404249be98ae8abcc88cc677378",
-   "company": "卢阿拉巴铜冶炼股份有限公司",
-   "title": "化学工程技术员",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "41208e3cbca43086bca24707e288926f",
-   "company": "阿里巴巴集团控股有限公司",
-   "title": "阿里控股-税务中台专员-税务",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "9a53fd6e3899fa7fd1fa49605927682e",
-   "company": "阿里巴巴集团控股有限公司",
-   "title": "千问办公-基础设施开发工程师-杭州",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
    "dedup_key": "17b24f309844c75d9699765275513181",
    "company": "阿里巴巴集团控股有限公司",
    "title": "千问办公-AI研发工程师-钉钉企业协同产品",
@@ -213,64 +158,9 @@
   },
   {
    "score": 12,
-   "dedup_key": "ae0bbb065a5659fb12fc68001ce441cb",
-   "company": "健帆集团",
-   "title": "区域学术/市场经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "7ce1a0cf81fd1c375e84d5cf8fdb2816",
-   "company": "浙江零跑科技股份有限公司",
-   "title": "智驾产品经理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "cb0e0467e8886faaf2188dff12921e7b",
-   "company": "高梵(浙江)信息技术有限公司",
-   "title": "HRBP",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
    "dedup_key": "3fc0bc7bbcffce7c7a9dedf880c51231",
    "company": "阿里巴巴集团控股有限公司",
    "title": "海外招聘专员-阿里国际",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "cc340ebbf644e9865046b18cd0621a94",
-   "company": "保翼科技（深圳）有限公司",
-   "title": "产品专员/助理",
-   "location": "",
-   "salary": "",
-   "deadline": "",
-   "url": "https://www.iguopin.com/job-detail?id=",
-   "source": "iguopin"
-  },
-  {
-   "score": 12,
-   "dedup_key": "c6c44e7ded4bc5090619e2f5c2c2d672",
-   "company": "浙江康莱宝体育用品股份有限公司",
-   "title": "外贸经理",
    "location": "",
    "salary": "",
    "deadline": "",

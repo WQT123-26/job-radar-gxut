@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-02T12:31:31",
+  "updated_at": "2027-01-02T18:40:55",
   "slot": "晚间",
   "jobs": [
     {
       "score": 12,
-      "dedup_key": "e64acf720b9bd19d1a6ef2c18d9dd79f",
+      "dedup_key": "0c9fe0279593fb36f9cdbcf03bab231e",
       "company": "国药东风总医院",
-      "title": "肾脏内科医师",
+      "title": "重症医学科医师",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -15,9 +15,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "a4fdb56455487d5250a57b179a78697b",
+      "dedup_key": "2d841a7950ef0cf4ea6f6ee93f4f1893",
       "company": "国药东风总医院",
-      "title": "心血管内科医师",
+      "title": "耳鼻咽喉科医师",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -26,31 +26,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "05a8943a570d25732f8a7f4deba3cde1",
-      "company": "中车科技园发展有限公司",
-      "title": "出纳",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "b010e7a50608fd7dff4b7ba8a12d4df3",
-      "company": "嘉友国际物流股份有限公司",
-      "title": "大区财务经理（中蒙物流、贸易）",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "beea5e49498588c83b431fb95bbc802c",
+      "dedup_key": "fb94f404249be98ae8abcc88cc677378",
       "company": "卢阿拉巴铜冶炼股份有限公司",
-      "title": "法务专员",
+      "title": "化学工程技术员",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -59,20 +37,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "ca278ddfbd5d00a232870e999f293b27",
-      "company": "卢阿拉巴铜冶炼股份有限公司",
-      "title": "冶金技术员",
-      "location": "",
-      "salary": "",
-      "deadline": "",
-      "url": "https://www.iguopin.com/job-detail?id=",
-      "source": "iguopin"
-    },
-    {
-      "score": 12,
-      "dedup_key": "173060130a62813e12f09a47eaf29243",
+      "dedup_key": "41208e3cbca43086bca24707e288926f",
       "company": "阿里巴巴集团控股有限公司",
-      "title": "阿里妈妈-家享生活广告营销顾问-广州",
+      "title": "阿里控股-税务中台专员-税务",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -81,9 +48,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "fe3b0fd0e4904daa9058f07acb221e97",
+      "dedup_key": "9a53fd6e3899fa7fd1fa49605927682e",
       "company": "阿里巴巴集团控股有限公司",
-      "title": "阿里控股-税务专员-（杭州）",
+      "title": "千问办公-基础设施开发工程师-杭州",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -92,9 +59,9 @@
     },
     {
       "score": 12,
-      "dedup_key": "92bde6c7b3fd89b825caf16d63f82c96",
-      "company": "杭州华光焊接新材料股份有限公司",
-      "title": "工业AI工程师（焊接工艺方向）",
+      "dedup_key": "ae0bbb065a5659fb12fc68001ce441cb",
+      "company": "健帆集团",
+      "title": "区域学术/市场经理",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -103,9 +70,42 @@
     },
     {
       "score": 12,
-      "dedup_key": "e6285274a1b5b0d37290da1b31f0cdf1",
-      "company": "认养一头牛控股集团股份有限公司",
-      "title": "常温奶产品经理",
+      "dedup_key": "7ce1a0cf81fd1c375e84d5cf8fdb2816",
+      "company": "浙江零跑科技股份有限公司",
+      "title": "智驾产品经理",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "cb0e0467e8886faaf2188dff12921e7b",
+      "company": "高梵(浙江)信息技术有限公司",
+      "title": "HRBP",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "cc340ebbf644e9865046b18cd0621a94",
+      "company": "保翼科技（深圳）有限公司",
+      "title": "产品专员/助理",
+      "location": "",
+      "salary": "",
+      "deadline": "",
+      "url": "https://www.iguopin.com/job-detail?id=",
+      "source": "iguopin"
+    },
+    {
+      "score": 12,
+      "dedup_key": "c6c44e7ded4bc5090619e2f5c2c2d672",
+      "company": "浙江康莱宝体育用品股份有限公司",
+      "title": "外贸经理",
       "location": "",
       "salary": "",
       "deadline": "",
@@ -113,8 +113,8 @@
       "source": "iguopin"
     }
   ],
-  "pool_remaining": 312,
+  "pool_remaining": 302,
   "source_errors": [],
-  "raw_count": 527,
+  "raw_count": 213,
   "fresh_count": 10
 }
